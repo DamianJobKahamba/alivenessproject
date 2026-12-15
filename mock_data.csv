@@ -1,0 +1,1601 @@
+record_id,period,housing,insurance,food,age,care_visits,baseline_vl,missed_appts,suppressed_12m
+1,Feb 2026,Stable,Medicaid / Medicare,No,26,7,3.0,0,1
+2,Aug 2025,Stable,Uninsured,Yes,37,7,2.8,0,1
+3,Feb 2025,Stable,Medicaid / Medicare,No,49,9,2.0,3,1
+4,Jun 2025,Unstable,Private,Yes,35,6,4.2,1,1
+5,Jun 2026,Unstable,Medicaid / Medicare,Yes,54,6,3.0,2,1
+6,May 2025,Stable,Uninsured,Yes,48,6,1.9,0,1
+7,Jan 2026,Unstable,Private,Yes,35,9,4.0,2,1
+8,Sep 2026,Experiencing homelessness,Private,No,56,8,1.7,1,1
+9,Jan 2026,Stable,Medicaid / Medicare,No,44,7,1.7,5,1
+10,Sep 2026,Stable,Private,Yes,37,1,4.5,1,1
+11,Aug 2025,Stable,Medicaid / Medicare,No,36,8,3.5,0,1
+12,Mar 2025,Stable,Private,Yes,33,9,4.1,1,1
+13,Mar 2025,Unstable,Medicaid / Medicare,No,53,3,3.9,4,0
+14,Jul 2025,Unstable,Private,Yes,63,6,2.7,1,1
+15,Mar 2026,Unstable,Medicaid / Medicare,No,48,2,3.6,4,1
+16,Apr 2026,Stable,Uninsured,No,44,7,3.3,3,1
+17,Mar 2026,Unstable,Medicaid / Medicare,No,43,5,2.9,4,0
+18,May 2026,Stable,Uninsured,No,49,2,3.0,1,1
+19,Aug 2026,Stable,Uninsured,Yes,29,6,2.6,3,1
+20,Nov 2025,Unstable,Medicaid / Medicare,Yes,45,3,3.9,4,0
+21,Apr 2025,Unstable,Uninsured,No,56,8,1.7,1,1
+22,Dec 2025,Unstable,Medicaid / Medicare,No,61,9,4.2,4,1
+23,Jan 2026,Stable,Medicaid / Medicare,No,56,6,4.1,0,1
+24,Jun 2026,Unstable,Private,No,63,5,3.4,3,1
+25,Jan 2025,Stable,Medicaid / Medicare,Yes,33,4,3.9,2,0
+26,Nov 2025,Stable,Uninsured,No,42,9,4.1,0,1
+27,Jan 2025,Stable,Medicaid / Medicare,Yes,64,6,4.4,1,1
+28,Dec 2026,Stable,Private,No,21,6,4.0,1,1
+29,Sep 2026,Experiencing homelessness,Uninsured,No,67,11,4.1,0,1
+30,Aug 2025,Unstable,Medicaid / Medicare,Yes,48,7,4.1,2,1
+31,Aug 2025,Unstable,Private,No,42,4,3.2,1,1
+32,Mar 2025,Stable,Private,No,55,2,4.6,0,0
+33,Jul 2026,Stable,Medicaid / Medicare,Yes,44,3,2.9,0,1
+34,Jul 2025,Unstable,Uninsured,No,35,7,3.3,2,1
+35,Sep 2025,Unstable,Medicaid / Medicare,No,25,5,3.6,2,1
+36,Feb 2025,Stable,Medicaid / Medicare,Yes,46,6,3.5,2,1
+37,Jul 2026,Stable,Uninsured,Yes,30,6,3.6,2,1
+38,Nov 2026,Stable,Uninsured,No,56,5,4.9,4,1
+39,Jan 2025,Stable,Uninsured,No,43,7,3.2,1,1
+40,Apr 2026,Unstable,Medicaid / Medicare,No,32,6,4.6,1,1
+41,Jan 2026,Experiencing homelessness,Uninsured,Yes,55,3,4.8,1,0
+42,May 2025,Unstable,Medicaid / Medicare,Yes,38,9,2.7,1,1
+43,Dec 2026,Unstable,Medicaid / Medicare,No,56,9,3.1,2,1
+44,Jan 2025,Stable,Private,No,31,8,2.4,0,1
+45,Dec 2025,Unstable,Uninsured,Yes,49,5,2.6,2,1
+46,Sep 2026,Stable,Medicaid / Medicare,No,52,2,3.3,2,1
+47,Nov 2025,Unstable,Medicaid / Medicare,Yes,34,5,3.1,0,1
+48,Sep 2025,Experiencing homelessness,Medicaid / Medicare,Yes,38,6,4.0,2,1
+49,Sep 2025,Stable,Uninsured,No,49,4,3.6,3,0
+50,Jun 2025,Stable,Medicaid / Medicare,Yes,49,6,4.7,2,1
+51,May 2026,Stable,Uninsured,No,38,0,2.3,1,1
+52,Oct 2025,Stable,Medicaid / Medicare,No,37,3,2.7,1,1
+53,Jan 2025,Experiencing homelessness,Private,Yes,42,4,2.8,1,1
+54,Apr 2025,Unstable,Medicaid / Medicare,Yes,45,3,3.2,3,1
+55,Apr 2026,Stable,Private,No,41,3,3.2,2,1
+56,Feb 2025,Experiencing homelessness,Uninsured,No,32,7,3.7,2,1
+57,May 2025,Stable,Uninsured,No,65,3,3.5,1,1
+58,Jan 2025,Stable,Uninsured,No,46,7,4.1,3,1
+59,Oct 2026,Stable,Medicaid / Medicare,No,47,5,2.3,2,1
+60,Jan 2025,Unstable,Medicaid / Medicare,No,44,5,2.8,0,1
+61,Mar 2026,Stable,Private,No,59,7,3.4,0,1
+62,Mar 2026,Unstable,Private,No,30,3,2.3,0,1
+63,Nov 2025,Unstable,Private,No,38,8,3.1,2,1
+64,Aug 2025,Stable,Private,No,59,8,4.0,0,1
+65,Aug 2025,Stable,Private,No,60,3,4.2,4,1
+66,Jul 2025,Stable,Medicaid / Medicare,No,45,5,3.6,2,1
+67,Sep 2026,Unstable,Private,No,46,8,4.1,2,0
+68,Dec 2025,Unstable,Medicaid / Medicare,Yes,44,8,3.9,0,1
+69,Sep 2025,Stable,Medicaid / Medicare,Yes,50,3,3.2,0,1
+70,Apr 2026,Stable,Uninsured,No,56,2,4.1,1,1
+71,Sep 2025,Stable,Private,Yes,57,4,4.2,1,1
+72,Jun 2025,Stable,Medicaid / Medicare,No,18,3,3.1,4,0
+73,Aug 2025,Experiencing homelessness,Uninsured,No,49,0,3.9,4,0
+74,Apr 2025,Stable,Private,Yes,47,7,1.7,2,1
+75,Jan 2025,Stable,Private,No,32,9,4.6,1,1
+76,May 2026,Unstable,Uninsured,Yes,24,9,3.5,4,1
+77,Oct 2026,Stable,Private,No,37,4,3.0,1,1
+78,Jul 2025,Stable,Medicaid / Medicare,Yes,40,5,3.5,0,1
+79,Mar 2026,Stable,Uninsured,No,34,6,3.0,3,1
+80,Sep 2026,Experiencing homelessness,Medicaid / Medicare,Yes,27,7,4.1,2,1
+81,Oct 2025,Stable,Uninsured,Yes,48,2,4.1,1,1
+82,Jan 2026,Experiencing homelessness,Medicaid / Medicare,Yes,62,6,4.4,0,1
+83,Nov 2026,Stable,Private,Yes,53,5,4.2,2,1
+84,Dec 2026,Stable,Private,Yes,50,7,2.5,1,1
+85,Feb 2025,Stable,Medicaid / Medicare,No,30,5,4.0,0,1
+86,May 2025,Stable,Private,No,31,7,2.7,1,1
+87,Nov 2026,Stable,Medicaid / Medicare,No,23,0,4.9,2,1
+88,Apr 2025,Unstable,Private,Yes,63,0,3.6,0,1
+89,May 2026,Stable,Private,Yes,65,6,2.0,2,1
+90,Apr 2025,Stable,Private,Yes,33,2,4.9,2,0
+91,Oct 2026,Unstable,Uninsured,Yes,51,5,4.7,5,0
+92,Dec 2026,Unstable,Medicaid / Medicare,No,46,5,4.7,1,1
+93,May 2025,Unstable,Medicaid / Medicare,Yes,46,6,3.5,0,1
+94,May 2026,Unstable,Medicaid / Medicare,No,68,4,4.4,2,1
+95,Feb 2026,Stable,Medicaid / Medicare,No,49,6,2.8,0,1
+96,Mar 2026,Unstable,Uninsured,No,39,5,2.9,1,0
+97,Jul 2025,Stable,Medicaid / Medicare,No,54,8,5.3,1,1
+98,Sep 2025,Stable,Private,No,31,2,4.6,2,0
+99,Sep 2026,Stable,Uninsured,Yes,31,10,3.9,2,1
+100,Apr 2025,Stable,Private,Yes,29,4,4.5,1,0
+101,Nov 2026,Stable,Medicaid / Medicare,Yes,36,9,3.2,3,1
+102,Jan 2025,Stable,Medicaid / Medicare,No,56,3,5.1,3,1
+103,Oct 2026,Experiencing homelessness,Private,Yes,28,5,4.8,0,1
+104,Aug 2026,Unstable,Private,Yes,36,2,3.0,0,1
+105,Feb 2025,Stable,Medicaid / Medicare,No,43,5,3.4,2,1
+106,Dec 2025,Stable,Medicaid / Medicare,Yes,57,6,4.6,3,1
+107,Jan 2026,Stable,Medicaid / Medicare,No,48,0,2.5,1,1
+108,Dec 2026,Stable,Private,Yes,22,1,2.8,2,1
+109,Jun 2025,Experiencing homelessness,Medicaid / Medicare,No,38,7,2.1,0,1
+110,Jan 2025,Stable,Uninsured,Yes,38,1,2.1,1,1
+111,Nov 2025,Stable,Medicaid / Medicare,Yes,33,6,3.7,3,0
+112,Sep 2026,Stable,Private,Yes,42,7,4.0,1,1
+113,Jul 2025,Stable,Uninsured,No,53,5,3.2,0,1
+114,Apr 2025,Stable,Medicaid / Medicare,No,51,8,2.9,1,1
+115,Nov 2026,Stable,Private,No,53,6,3.3,2,1
+116,Dec 2026,Stable,Uninsured,Yes,44,8,3.8,2,1
+117,Jan 2025,Stable,Uninsured,Yes,49,2,2.7,0,1
+118,Apr 2025,Stable,Private,Yes,71,4,3.9,2,1
+119,Oct 2025,Stable,Uninsured,No,66,3,2.9,0,1
+120,Jun 2025,Stable,Medicaid / Medicare,No,18,4,4.1,0,0
+121,Feb 2026,Stable,Private,Yes,62,4,3.5,2,1
+122,Dec 2025,Experiencing homelessness,Private,No,40,4,3.2,1,1
+123,Oct 2026,Unstable,Medicaid / Medicare,No,30,2,3.9,1,0
+124,Jan 2026,Stable,Medicaid / Medicare,No,62,3,3.8,1,1
+125,Apr 2026,Stable,Medicaid / Medicare,No,60,4,3.7,3,1
+126,Apr 2025,Stable,Private,Yes,64,2,4.1,2,1
+127,Dec 2025,Stable,Uninsured,Yes,48,2,3.9,2,1
+128,Jun 2026,Unstable,Medicaid / Medicare,Yes,36,5,4.7,2,1
+129,Apr 2026,Unstable,Uninsured,Yes,42,7,4.0,2,1
+130,Oct 2026,Stable,Medicaid / Medicare,No,40,9,3.0,0,1
+131,Jul 2026,Stable,Private,Yes,59,5,4.1,1,1
+132,Feb 2025,Unstable,Medicaid / Medicare,Yes,46,6,5.1,3,1
+133,Oct 2025,Experiencing homelessness,Uninsured,Yes,58,5,3.9,4,0
+134,May 2025,Unstable,Medicaid / Medicare,No,36,8,4.2,2,1
+135,May 2025,Stable,Medicaid / Medicare,No,42,5,2.8,0,1
+136,Jul 2026,Stable,Medicaid / Medicare,No,50,4,3.1,1,1
+137,Apr 2026,Stable,Private,Yes,50,3,2.3,2,1
+138,Feb 2025,Stable,Private,No,41,6,3.2,2,1
+139,Nov 2026,Stable,Private,No,46,5,5.1,1,1
+140,May 2026,Stable,Uninsured,No,39,8,2.9,3,1
+141,Oct 2025,Experiencing homelessness,Private,Yes,25,1,3.9,0,1
+142,Jun 2026,Stable,Private,No,47,6,1.7,4,1
+143,Jul 2025,Unstable,Medicaid / Medicare,No,33,8,4.9,0,1
+144,Oct 2026,Experiencing homelessness,Private,Yes,64,7,3.4,2,1
+145,Apr 2025,Stable,Medicaid / Medicare,No,49,3,3.0,0,0
+146,Jan 2026,Experiencing homelessness,Medicaid / Medicare,No,67,8,3.9,2,0
+147,Jun 2026,Unstable,Medicaid / Medicare,Yes,47,6,3.7,0,1
+148,Sep 2025,Unstable,Medicaid / Medicare,Yes,57,9,3.6,0,1
+149,Aug 2026,Stable,Private,No,64,5,4.8,4,1
+150,Mar 2025,Unstable,Private,No,45,8,4.0,3,1
+151,Dec 2025,Experiencing homelessness,Medicaid / Medicare,No,36,4,3.6,3,1
+152,Jul 2025,Experiencing homelessness,Uninsured,No,44,4,2.6,0,1
+153,Dec 2026,Experiencing homelessness,Medicaid / Medicare,Yes,38,2,4.1,0,1
+154,Apr 2025,Unstable,Private,No,57,5,2.6,0,1
+155,Dec 2026,Experiencing homelessness,Private,Yes,57,9,1.9,1,1
+156,Jan 2026,Unstable,Uninsured,Yes,37,6,3.6,2,1
+157,Feb 2026,Stable,Private,Yes,45,2,3.6,1,1
+158,Jan 2025,Unstable,Uninsured,Yes,33,6,3.0,0,1
+159,Apr 2026,Unstable,Uninsured,No,31,1,3.6,0,0
+160,Jul 2026,Unstable,Medicaid / Medicare,Yes,40,6,4.4,0,1
+161,Jan 2026,Stable,Private,Yes,42,6,1.7,1,1
+162,Dec 2026,Unstable,Uninsured,Yes,43,1,4.8,1,1
+163,Apr 2026,Experiencing homelessness,Medicaid / Medicare,No,33,5,2.5,3,0
+164,Apr 2025,Stable,Private,Yes,38,6,2.8,0,1
+165,Jun 2026,Experiencing homelessness,Uninsured,No,19,9,2.7,2,0
+166,Apr 2026,Unstable,Medicaid / Medicare,No,35,2,2.8,1,1
+167,Mar 2026,Stable,Medicaid / Medicare,No,42,6,3.6,1,1
+168,Oct 2026,Experiencing homelessness,Private,No,50,0,3.1,0,1
+169,Nov 2025,Stable,Private,Yes,73,9,4.7,3,1
+170,Jun 2025,Stable,Uninsured,Yes,39,4,4.1,2,0
+171,Nov 2026,Unstable,Medicaid / Medicare,Yes,31,6,4.1,2,1
+172,Oct 2026,Stable,Private,Yes,33,6,5.3,2,1
+173,Nov 2025,Stable,Medicaid / Medicare,No,49,3,2.8,2,1
+174,Jun 2026,Stable,Private,Yes,45,3,3.8,3,1
+175,Feb 2026,Stable,Uninsured,No,35,2,3.3,1,0
+176,Jul 2026,Stable,Medicaid / Medicare,No,30,0,6.0,2,0
+177,Mar 2025,Stable,Private,No,41,4,3.4,2,1
+178,Jul 2025,Stable,Private,No,31,5,4.0,0,1
+179,May 2025,Experiencing homelessness,Medicaid / Medicare,Yes,64,3,2.3,2,1
+180,May 2026,Stable,Medicaid / Medicare,No,45,7,2.7,0,1
+181,Jun 2025,Stable,Medicaid / Medicare,No,52,7,3.1,0,1
+182,Aug 2026,Unstable,Medicaid / Medicare,No,42,6,3.4,2,1
+183,Jun 2025,Unstable,Private,No,31,4,3.5,1,1
+184,Oct 2026,Unstable,Medicaid / Medicare,No,33,2,3.9,1,1
+185,Sep 2026,Stable,Medicaid / Medicare,No,73,0,1.7,1,1
+186,Feb 2026,Stable,Medicaid / Medicare,Yes,62,6,1.9,1,1
+187,Jan 2026,Stable,Private,Yes,44,9,3.9,1,1
+188,Mar 2025,Unstable,Medicaid / Medicare,Yes,57,5,5.2,2,1
+189,Feb 2025,Unstable,Medicaid / Medicare,Yes,47,3,3.0,3,0
+190,Apr 2026,Unstable,Medicaid / Medicare,Yes,55,1,3.6,2,1
+191,May 2025,Stable,Medicaid / Medicare,Yes,18,3,4.0,0,0
+192,Oct 2025,Stable,Medicaid / Medicare,Yes,36,8,4.0,2,0
+193,Jun 2026,Unstable,Medicaid / Medicare,Yes,47,1,3.0,3,0
+194,Oct 2026,Stable,Medicaid / Medicare,No,44,5,3.8,1,0
+195,Nov 2026,Stable,Private,No,54,6,3.5,1,0
+196,Sep 2025,Stable,Medicaid / Medicare,Yes,63,5,3.3,3,1
+197,Jan 2026,Unstable,Medicaid / Medicare,Yes,53,7,3.6,1,1
+198,Mar 2026,Stable,Private,No,31,0,3.4,1,1
+199,Mar 2025,Unstable,Private,No,55,5,3.9,1,1
+200,Feb 2026,Stable,Private,Yes,38,8,3.6,0,1
+201,Sep 2025,Stable,Private,No,31,4,2.4,4,1
+202,Apr 2025,Stable,Private,Yes,58,4,2.0,0,1
+203,Feb 2025,Stable,Uninsured,No,52,6,3.4,2,1
+204,Jun 2026,Stable,Medicaid / Medicare,No,44,4,2.8,2,1
+205,Aug 2025,Stable,Medicaid / Medicare,No,50,7,4.3,1,1
+206,Nov 2025,Stable,Private,Yes,49,8,3.2,0,1
+207,Feb 2026,Stable,Private,No,60,8,3.8,3,1
+208,Jan 2026,Stable,Medicaid / Medicare,No,42,9,3.3,0,1
+209,Feb 2025,Stable,Uninsured,No,41,7,2.9,0,1
+210,Nov 2025,Unstable,Medicaid / Medicare,Yes,49,2,4.8,2,1
+211,May 2025,Stable,Medicaid / Medicare,Yes,18,5,4.0,1,1
+212,Jan 2025,Unstable,Uninsured,No,73,7,4.0,0,1
+213,Nov 2025,Stable,Medicaid / Medicare,Yes,54,11,2.9,1,1
+214,Mar 2025,Stable,Medicaid / Medicare,No,41,1,2.5,3,1
+215,Dec 2025,Unstable,Uninsured,Yes,42,4,3.9,0,0
+216,Jan 2026,Experiencing homelessness,Medicaid / Medicare,Yes,23,4,3.7,3,1
+217,Feb 2026,Stable,Medicaid / Medicare,Yes,56,6,2.4,3,1
+218,Oct 2025,Stable,Medicaid / Medicare,No,45,7,2.5,1,1
+219,Nov 2026,Unstable,Uninsured,No,43,3,3.0,0,1
+220,Nov 2025,Unstable,Uninsured,No,58,6,3.4,1,1
+221,Aug 2025,Unstable,Medicaid / Medicare,No,23,2,4.4,2,1
+222,Jun 2025,Stable,Uninsured,Yes,34,4,2.8,3,1
+223,Jan 2025,Unstable,Medicaid / Medicare,Yes,46,0,2.4,1,1
+224,Feb 2026,Stable,Private,Yes,52,4,2.1,3,1
+225,May 2026,Unstable,Medicaid / Medicare,No,28,6,3.2,3,1
+226,Nov 2025,Experiencing homelessness,Medicaid / Medicare,No,28,4,3.7,0,1
+227,Jul 2026,Unstable,Medicaid / Medicare,No,62,2,3.9,2,1
+228,Jan 2026,Unstable,Private,Yes,50,7,3.6,0,1
+229,Aug 2025,Stable,Private,No,25,8,4.1,4,1
+230,Mar 2026,Unstable,Uninsured,No,50,8,4.9,2,0
+231,Feb 2025,Unstable,Private,No,26,6,2.3,1,1
+232,Dec 2026,Stable,Uninsured,Yes,62,4,3.7,0,1
+233,Sep 2025,Experiencing homelessness,Uninsured,No,38,6,4.5,1,0
+234,Jun 2026,Stable,Medicaid / Medicare,No,51,10,2.8,1,1
+235,Oct 2025,Unstable,Private,No,50,5,4.1,1,0
+236,Mar 2026,Unstable,Medicaid / Medicare,No,58,4,3.3,0,1
+237,Mar 2025,Stable,Private,No,45,2,3.3,4,1
+238,May 2026,Stable,Medicaid / Medicare,Yes,43,7,3.8,1,1
+239,Jun 2026,Stable,Medicaid / Medicare,No,52,2,2.1,2,1
+240,Jul 2025,Stable,Uninsured,No,48,8,5.1,1,1
+241,Aug 2026,Stable,Private,Yes,46,4,2.5,2,1
+242,Jul 2026,Stable,Medicaid / Medicare,Yes,39,1,3.1,2,1
+243,Dec 2026,Stable,Medicaid / Medicare,Yes,44,6,2.3,0,1
+244,Jul 2025,Stable,Medicaid / Medicare,Yes,40,1,5.0,2,1
+245,Sep 2026,Unstable,Uninsured,No,54,3,4.8,4,0
+246,May 2026,Stable,Medicaid / Medicare,Yes,25,4,2.2,0,1
+247,Aug 2025,Experiencing homelessness,Private,No,56,2,2.8,3,0
+248,Jun 2025,Stable,Medicaid / Medicare,Yes,32,4,3.8,0,1
+249,Feb 2026,Stable,Private,No,38,0,2.2,2,1
+250,Aug 2026,Unstable,Medicaid / Medicare,Yes,39,5,5.1,0,1
+251,Jun 2025,Stable,Private,Yes,40,6,2.8,4,1
+252,Sep 2025,Stable,Private,Yes,27,6,3.9,4,1
+253,Jul 2026,Stable,Private,Yes,50,3,4.1,3,1
+254,Oct 2026,Stable,Private,No,55,5,1.7,1,1
+255,Apr 2026,Stable,Uninsured,Yes,53,4,4.5,2,0
+256,Aug 2026,Unstable,Medicaid / Medicare,Yes,66,0,3.1,0,1
+257,May 2025,Stable,Uninsured,No,62,2,2.8,4,1
+258,Nov 2026,Stable,Private,No,46,3,1.9,4,1
+259,Oct 2025,Experiencing homelessness,Uninsured,Yes,51,6,4.8,1,1
+260,Jul 2026,Experiencing homelessness,Private,No,60,3,2.2,0,1
+261,May 2025,Stable,Uninsured,No,44,1,3.1,2,1
+262,Sep 2025,Stable,Medicaid / Medicare,Yes,47,5,4.0,0,1
+263,Jan 2025,Experiencing homelessness,Private,Yes,49,3,4.1,2,1
+264,May 2025,Stable,Private,No,42,6,3.2,3,1
+265,Sep 2025,Stable,Uninsured,No,20,4,3.7,0,1
+266,Oct 2026,Stable,Medicaid / Medicare,Yes,39,3,1.7,1,1
+267,Nov 2026,Stable,Medicaid / Medicare,Yes,78,5,5.3,0,1
+268,Feb 2025,Stable,Medicaid / Medicare,No,61,1,5.5,4,0
+269,Jun 2026,Stable,Private,No,34,5,1.9,2,1
+270,Dec 2026,Stable,Medicaid / Medicare,Yes,42,9,4.8,1,1
+271,Nov 2025,Stable,Medicaid / Medicare,No,45,6,1.8,3,1
+272,Apr 2025,Stable,Medicaid / Medicare,No,22,6,4.7,2,1
+273,Jul 2026,Stable,Medicaid / Medicare,No,31,2,1.9,3,1
+274,Mar 2026,Stable,Uninsured,No,57,6,2.4,2,1
+275,Jan 2026,Stable,Private,Yes,48,2,4.1,0,1
+276,Jan 2026,Stable,Private,No,24,2,3.2,1,0
+277,Jun 2025,Stable,Medicaid / Medicare,No,39,0,3.1,2,1
+278,May 2026,Stable,Medicaid / Medicare,No,37,4,2.6,0,1
+279,Mar 2026,Stable,Uninsured,Yes,36,6,3.5,1,1
+280,Apr 2025,Stable,Private,No,47,8,3.4,3,1
+281,Sep 2025,Experiencing homelessness,Uninsured,Yes,18,2,4.3,1,1
+282,Oct 2025,Unstable,Private,Yes,46,6,3.8,2,1
+283,Oct 2025,Stable,Medicaid / Medicare,Yes,47,1,4.4,1,0
+284,Feb 2026,Unstable,Medicaid / Medicare,No,50,5,2.0,0,1
+285,Nov 2026,Unstable,Private,No,49,5,4.2,2,0
+286,Aug 2026,Unstable,Private,No,56,5,3.2,0,1
+287,Apr 2026,Unstable,Medicaid / Medicare,Yes,48,4,3.7,1,1
+288,Mar 2026,Stable,Medicaid / Medicare,No,52,2,4.3,1,1
+289,Feb 2025,Unstable,Medicaid / Medicare,Yes,42,2,2.8,3,1
+290,May 2026,Stable,Medicaid / Medicare,No,35,3,3.2,0,1
+291,Apr 2026,Stable,Private,No,31,0,3.3,1,1
+292,Jul 2025,Stable,Medicaid / Medicare,No,30,7,2.7,3,1
+293,Oct 2026,Stable,Medicaid / Medicare,Yes,27,0,4.3,0,0
+294,Oct 2025,Unstable,Uninsured,No,46,5,3.4,0,1
+295,Feb 2025,Experiencing homelessness,Private,No,41,5,4.2,2,1
+296,Mar 2026,Stable,Private,Yes,42,6,4.0,1,0
+297,Mar 2026,Stable,Uninsured,No,54,7,3.7,0,1
+298,Sep 2025,Stable,Private,No,42,6,3.1,0,1
+299,Jun 2026,Unstable,Medicaid / Medicare,No,61,7,3.1,1,1
+300,Aug 2026,Stable,Uninsured,Yes,37,4,3.1,3,0
+301,Sep 2025,Stable,Uninsured,No,28,3,4.0,0,1
+302,Sep 2026,Stable,Private,No,32,6,3.4,2,1
+303,Aug 2026,Stable,Medicaid / Medicare,Yes,43,3,1.7,0,1
+304,Jan 2025,Unstable,Private,No,21,5,1.7,2,1
+305,Aug 2025,Unstable,Private,Yes,37,3,3.5,0,1
+306,Nov 2025,Unstable,Private,Yes,46,3,2.7,1,1
+307,Jul 2026,Experiencing homelessness,Medicaid / Medicare,No,37,5,3.8,0,1
+308,Jun 2025,Stable,Medicaid / Medicare,Yes,46,4,4.2,3,1
+309,Feb 2025,Unstable,Medicaid / Medicare,No,56,0,2.3,2,1
+310,Apr 2026,Unstable,Medicaid / Medicare,No,55,7,2.7,2,1
+311,Sep 2026,Experiencing homelessness,Private,No,41,6,3.7,1,0
+312,Oct 2026,Unstable,Medicaid / Medicare,No,34,2,3.5,3,1
+313,Mar 2025,Stable,Medicaid / Medicare,No,51,7,4.0,2,1
+314,Jul 2025,Unstable,Private,No,34,9,3.9,1,1
+315,Jan 2026,Stable,Medicaid / Medicare,Yes,38,9,4.4,0,1
+316,Sep 2025,Unstable,Medicaid / Medicare,Yes,28,11,1.7,2,1
+317,Oct 2026,Stable,Private,Yes,29,1,3.1,3,0
+318,Nov 2025,Unstable,Medicaid / Medicare,Yes,28,3,3.6,2,0
+319,Jun 2025,Stable,Private,Yes,44,0,2.9,2,1
+320,Jan 2026,Stable,Medicaid / Medicare,No,18,6,3.4,2,1
+321,Jan 2025,Unstable,Medicaid / Medicare,Yes,63,2,2.9,3,1
+322,Dec 2025,Experiencing homelessness,Medicaid / Medicare,No,58,2,2.3,3,0
+323,Jan 2025,Stable,Medicaid / Medicare,No,51,4,3.0,3,1
+324,Dec 2025,Unstable,Private,No,51,5,3.3,1,0
+325,Aug 2025,Stable,Uninsured,Yes,53,5,2.8,2,1
+326,Aug 2026,Stable,Medicaid / Medicare,No,56,8,3.2,3,1
+327,Dec 2025,Stable,Medicaid / Medicare,No,53,1,3.8,4,1
+328,Aug 2025,Unstable,Medicaid / Medicare,No,18,1,3.7,1,1
+329,Aug 2025,Unstable,Private,Yes,43,2,3.6,1,1
+330,Jan 2026,Unstable,Private,Yes,61,6,5.2,3,1
+331,Dec 2025,Experiencing homelessness,Uninsured,No,68,4,3.2,3,0
+332,May 2025,Experiencing homelessness,Uninsured,No,40,8,2.3,2,1
+333,Mar 2026,Unstable,Medicaid / Medicare,No,34,2,1.9,1,1
+334,Sep 2025,Stable,Uninsured,No,36,0,4.9,3,0
+335,Jun 2026,Stable,Medicaid / Medicare,No,34,4,3.8,1,1
+336,Dec 2025,Stable,Medicaid / Medicare,Yes,35,5,3.4,4,1
+337,Mar 2025,Stable,Medicaid / Medicare,Yes,43,4,4.7,3,0
+338,Nov 2026,Stable,Uninsured,No,52,6,2.3,0,1
+339,Jan 2025,Stable,Private,No,49,6,1.7,1,1
+340,Jun 2026,Experiencing homelessness,Medicaid / Medicare,No,56,7,3.6,1,1
+341,May 2025,Stable,Private,Yes,42,6,2.5,1,1
+342,Jul 2025,Stable,Medicaid / Medicare,Yes,43,2,3.1,3,1
+343,Oct 2026,Stable,Uninsured,No,56,1,4.1,3,0
+344,Nov 2026,Stable,Uninsured,No,39,3,2.3,1,1
+345,Jul 2025,Experiencing homelessness,Uninsured,No,43,6,2.4,2,1
+346,Aug 2026,Stable,Medicaid / Medicare,No,56,8,1.7,0,1
+347,Mar 2026,Stable,Medicaid / Medicare,No,34,6,1.7,2,1
+348,Sep 2026,Experiencing homelessness,Medicaid / Medicare,Yes,54,5,4.0,2,1
+349,Mar 2026,Experiencing homelessness,Medicaid / Medicare,Yes,25,6,4.1,2,1
+350,Jul 2026,Unstable,Medicaid / Medicare,No,33,4,4.8,0,1
+351,Mar 2026,Unstable,Private,No,33,5,3.4,3,1
+352,Apr 2025,Experiencing homelessness,Medicaid / Medicare,Yes,39,0,2.2,1,0
+353,Jan 2026,Stable,Medicaid / Medicare,No,37,1,3.0,0,1
+354,Aug 2025,Stable,Medicaid / Medicare,No,44,4,2.0,1,1
+355,Sep 2025,Stable,Private,No,53,4,1.7,0,1
+356,Mar 2025,Stable,Medicaid / Medicare,No,68,4,3.4,0,1
+357,Feb 2026,Stable,Medicaid / Medicare,No,64,6,3.6,1,1
+358,Apr 2026,Stable,Private,No,49,4,5.9,3,1
+359,Aug 2025,Experiencing homelessness,Private,No,52,4,2.6,1,1
+360,Jul 2026,Stable,Medicaid / Medicare,No,36,3,5.5,2,0
+361,Feb 2025,Stable,Medicaid / Medicare,No,60,5,4.4,2,1
+362,Jul 2025,Unstable,Private,No,40,10,4.7,4,0
+363,Aug 2026,Unstable,Medicaid / Medicare,Yes,52,3,3.4,1,1
+364,Feb 2026,Stable,Medicaid / Medicare,No,29,5,2.9,2,1
+365,Jun 2025,Unstable,Medicaid / Medicare,No,40,4,2.7,3,1
+366,Feb 2025,Stable,Private,No,61,3,3.6,2,1
+367,Jun 2026,Stable,Medicaid / Medicare,Yes,58,5,4.3,1,0
+368,Nov 2025,Stable,Private,No,47,3,2.6,4,1
+369,Sep 2026,Stable,Medicaid / Medicare,Yes,74,4,3.4,0,1
+370,Jan 2025,Stable,Private,Yes,51,3,4.1,1,1
+371,Apr 2025,Stable,Uninsured,Yes,37,11,4.2,1,1
+372,May 2025,Stable,Private,No,35,6,2.0,2,1
+373,Aug 2025,Stable,Medicaid / Medicare,Yes,39,8,2.7,3,1
+374,Apr 2026,Stable,Uninsured,No,58,3,3.3,2,1
+375,Nov 2026,Stable,Private,No,55,9,4.0,1,1
+376,Nov 2026,Stable,Medicaid / Medicare,No,56,2,4.1,3,1
+377,Jan 2026,Stable,Medicaid / Medicare,Yes,47,7,2.6,2,1
+378,Aug 2026,Stable,Private,No,76,5,3.3,4,1
+379,Jan 2025,Stable,Medicaid / Medicare,No,40,4,3.1,2,1
+380,May 2026,Stable,Medicaid / Medicare,No,46,2,5.5,3,0
+381,Oct 2026,Stable,Private,No,77,4,3.8,3,1
+382,Oct 2025,Stable,Medicaid / Medicare,No,69,1,2.5,2,1
+383,Nov 2026,Stable,Medicaid / Medicare,Yes,30,4,2.8,1,1
+384,Mar 2025,Unstable,Medicaid / Medicare,Yes,52,4,3.7,1,1
+385,Jan 2025,Stable,Medicaid / Medicare,No,41,5,4.0,2,1
+386,Sep 2026,Unstable,Medicaid / Medicare,Yes,33,6,4.0,0,0
+387,Mar 2026,Unstable,Medicaid / Medicare,No,49,6,3.8,0,1
+388,Jun 2026,Unstable,Private,Yes,60,0,3.4,1,0
+389,Jul 2026,Stable,Uninsured,Yes,51,3,3.9,1,1
+390,May 2026,Stable,Private,Yes,59,3,3.4,2,1
+391,Aug 2025,Experiencing homelessness,Medicaid / Medicare,Yes,39,4,4.1,3,0
+392,Jun 2025,Stable,Uninsured,Yes,38,5,4.0,3,1
+393,May 2025,Stable,Uninsured,Yes,57,7,3.0,1,1
+394,Dec 2025,Unstable,Medicaid / Medicare,No,24,2,2.4,4,1
+395,Sep 2025,Unstable,Private,No,46,4,3.3,0,1
+396,Aug 2025,Stable,Private,No,61,5,4.1,2,1
+397,Oct 2026,Stable,Medicaid / Medicare,No,44,9,4.5,2,1
+398,Sep 2025,Stable,Private,Yes,53,4,4.0,1,1
+399,Apr 2026,Unstable,Medicaid / Medicare,No,50,9,1.8,4,1
+400,Apr 2026,Stable,Medicaid / Medicare,No,52,4,1.7,4,1
+401,Sep 2025,Experiencing homelessness,Medicaid / Medicare,Yes,28,5,2.0,4,1
+402,May 2026,Stable,Medicaid / Medicare,No,57,5,4.4,2,1
+403,Jan 2026,Stable,Uninsured,No,53,4,3.9,0,1
+404,Aug 2025,Unstable,Uninsured,No,67,4,3.6,2,1
+405,Jan 2025,Stable,Medicaid / Medicare,Yes,29,5,2.4,2,1
+406,Jun 2026,Stable,Private,No,21,8,2.8,1,1
+407,Feb 2025,Stable,Uninsured,No,52,6,4.2,4,0
+408,Jun 2025,Stable,Medicaid / Medicare,Yes,40,4,4.7,1,1
+409,Apr 2026,Stable,Private,Yes,78,2,2.9,2,1
+410,Oct 2026,Stable,Private,Yes,53,4,2.0,0,1
+411,Oct 2026,Unstable,Medicaid / Medicare,Yes,42,4,3.0,3,1
+412,Jan 2026,Stable,Medicaid / Medicare,No,38,8,3.7,1,1
+413,Mar 2025,Experiencing homelessness,Medicaid / Medicare,No,58,6,4.8,0,1
+414,Mar 2025,Unstable,Medicaid / Medicare,Yes,38,3,2.7,1,1
+415,Feb 2025,Stable,Medicaid / Medicare,No,45,6,4.5,4,1
+416,Jul 2025,Stable,Medicaid / Medicare,No,53,2,2.7,2,1
+417,Nov 2025,Stable,Medicaid / Medicare,Yes,62,7,4.2,1,1
+418,Dec 2025,Unstable,Medicaid / Medicare,No,52,5,3.1,2,1
+419,Dec 2025,Stable,Uninsured,No,46,5,5.7,4,1
+420,Aug 2025,Stable,Medicaid / Medicare,No,32,5,3.9,1,1
+421,Jul 2026,Unstable,Medicaid / Medicare,No,48,1,4.4,3,1
+422,Apr 2026,Stable,Uninsured,Yes,47,6,3.0,1,1
+423,Dec 2026,Experiencing homelessness,Medicaid / Medicare,No,21,5,4.5,0,1
+424,Feb 2026,Unstable,Private,Yes,56,4,5.8,3,0
+425,Jun 2025,Stable,Uninsured,No,41,5,3.0,1,1
+426,Nov 2025,Stable,Medicaid / Medicare,No,65,5,3.0,3,1
+427,Apr 2025,Stable,Medicaid / Medicare,No,52,6,2.9,2,1
+428,Jun 2026,Stable,Medicaid / Medicare,No,45,2,3.5,4,1
+429,Sep 2026,Stable,Private,No,38,9,1.7,5,1
+430,Jun 2025,Stable,Private,Yes,49,4,4.4,0,1
+431,Apr 2026,Stable,Medicaid / Medicare,No,52,7,2.9,3,1
+432,Jun 2025,Unstable,Medicaid / Medicare,Yes,25,0,3.4,2,1
+433,Nov 2026,Stable,Medicaid / Medicare,No,35,5,5.0,0,1
+434,Sep 2026,Experiencing homelessness,Medicaid / Medicare,Yes,22,2,4.9,0,0
+435,Jun 2025,Stable,Private,No,24,9,5.0,0,1
+436,Oct 2025,Stable,Private,No,42,5,1.7,1,1
+437,Apr 2026,Stable,Private,Yes,30,3,2.8,0,1
+438,Nov 2026,Experiencing homelessness,Medicaid / Medicare,No,49,2,4.1,3,0
+439,May 2025,Stable,Medicaid / Medicare,Yes,59,2,4.0,0,1
+440,Dec 2026,Stable,Medicaid / Medicare,No,51,1,3.1,1,1
+441,Nov 2026,Stable,Medicaid / Medicare,Yes,59,3,3.7,0,1
+442,Jul 2026,Stable,Uninsured,Yes,42,5,3.7,3,0
+443,Oct 2025,Stable,Private,No,54,8,4.7,0,1
+444,Feb 2025,Stable,Private,Yes,54,6,3.5,0,1
+445,Feb 2025,Unstable,Medicaid / Medicare,Yes,42,8,4.3,3,1
+446,Aug 2025,Experiencing homelessness,Medicaid / Medicare,No,42,7,2.9,0,1
+447,Nov 2025,Experiencing homelessness,Medicaid / Medicare,Yes,46,1,3.7,1,1
+448,Aug 2026,Stable,Medicaid / Medicare,No,62,6,4.1,1,0
+449,Apr 2026,Unstable,Medicaid / Medicare,Yes,45,2,4.7,4,0
+450,May 2025,Stable,Medicaid / Medicare,Yes,57,7,4.8,5,1
+451,Mar 2026,Stable,Medicaid / Medicare,No,61,9,1.8,1,1
+452,Dec 2026,Unstable,Medicaid / Medicare,Yes,67,7,2.6,0,1
+453,Jul 2025,Stable,Medicaid / Medicare,No,56,4,3.2,2,1
+454,Jan 2025,Unstable,Private,No,37,5,2.6,0,1
+455,May 2026,Stable,Uninsured,No,42,6,4.9,0,0
+456,Sep 2026,Stable,Medicaid / Medicare,No,42,7,4.7,3,0
+457,Dec 2026,Stable,Uninsured,Yes,68,1,4.0,1,1
+458,Aug 2025,Unstable,Medicaid / Medicare,Yes,48,5,3.0,1,1
+459,May 2025,Stable,Private,No,41,6,2.4,2,1
+460,Dec 2025,Unstable,Uninsured,No,62,4,3.6,3,1
+461,Jul 2025,Unstable,Private,No,39,5,1.8,1,1
+462,Jan 2026,Stable,Private,No,42,6,3.6,2,0
+463,Jan 2025,Stable,Medicaid / Medicare,Yes,38,8,3.6,0,1
+464,Feb 2025,Stable,Private,No,43,11,3.0,3,1
+465,Jun 2026,Stable,Medicaid / Medicare,Yes,49,4,4.5,0,1
+466,Apr 2026,Stable,Medicaid / Medicare,No,53,2,2.7,2,1
+467,Jan 2025,Unstable,Uninsured,Yes,25,8,1.7,0,1
+468,Mar 2026,Stable,Medicaid / Medicare,No,60,5,3.6,1,1
+469,Oct 2026,Unstable,Medicaid / Medicare,No,38,7,1.7,4,1
+470,Oct 2026,Stable,Medicaid / Medicare,No,22,4,2.5,0,1
+471,Aug 2026,Stable,Medicaid / Medicare,Yes,53,5,3.8,2,1
+472,Sep 2025,Stable,Private,No,49,2,1.7,2,1
+473,Sep 2026,Stable,Uninsured,Yes,30,4,4.2,5,1
+474,Dec 2026,Stable,Private,No,78,1,3.9,2,0
+475,Aug 2025,Stable,Private,No,45,4,2.1,0,1
+476,Feb 2025,Stable,Medicaid / Medicare,No,45,3,3.2,0,1
+477,Aug 2025,Unstable,Private,Yes,56,4,3.3,2,1
+478,Dec 2026,Stable,Medicaid / Medicare,No,49,4,1.7,0,1
+479,Oct 2026,Experiencing homelessness,Medicaid / Medicare,No,45,7,1.7,2,1
+480,Nov 2026,Experiencing homelessness,Uninsured,Yes,38,8,2.2,1,1
+481,Feb 2026,Stable,Private,Yes,50,1,4.0,0,1
+482,Dec 2025,Stable,Private,Yes,33,5,3.0,1,1
+483,Apr 2025,Stable,Private,Yes,53,7,3.7,2,1
+484,Nov 2026,Stable,Medicaid / Medicare,Yes,64,4,3.3,0,1
+485,Jan 2025,Stable,Uninsured,Yes,57,8,2.1,1,1
+486,Jul 2025,Stable,Private,No,22,6,3.4,1,1
+487,Dec 2025,Unstable,Uninsured,Yes,26,6,3.6,3,1
+488,Nov 2025,Experiencing homelessness,Medicaid / Medicare,No,29,7,3.9,3,1
+489,May 2026,Stable,Private,Yes,18,5,4.8,0,0
+490,Jul 2025,Stable,Medicaid / Medicare,Yes,29,5,4.3,0,1
+491,Dec 2025,Experiencing homelessness,Medicaid / Medicare,Yes,20,7,2.2,1,1
+492,Nov 2026,Stable,Medicaid / Medicare,Yes,30,4,5.7,0,1
+493,Mar 2025,Stable,Medicaid / Medicare,No,53,5,4.6,4,0
+494,May 2025,Unstable,Private,Yes,34,4,4.1,1,1
+495,Sep 2026,Unstable,Uninsured,No,53,6,3.6,3,1
+496,Feb 2025,Unstable,Uninsured,Yes,44,5,2.6,1,1
+497,Mar 2025,Stable,Medicaid / Medicare,No,55,6,4.0,3,1
+498,Jan 2025,Unstable,Private,Yes,49,2,1.9,2,1
+499,Oct 2026,Stable,Medicaid / Medicare,No,51,5,3.3,4,1
+500,Mar 2026,Unstable,Uninsured,No,32,6,3.1,2,1
+501,Mar 2025,Unstable,Private,Yes,35,3,2.7,4,0
+502,Jul 2026,Stable,Private,No,43,4,2.7,2,1
+503,Mar 2026,Experiencing homelessness,Uninsured,Yes,48,10,2.6,0,0
+504,Oct 2025,Unstable,Medicaid / Medicare,Yes,36,6,3.2,0,1
+505,Sep 2026,Unstable,Uninsured,No,54,4,3.5,2,1
+506,Apr 2025,Stable,Uninsured,Yes,62,2,3.9,2,1
+507,Jun 2025,Stable,Medicaid / Medicare,No,48,4,3.2,2,1
+508,Oct 2026,Stable,Private,Yes,52,1,2.2,0,1
+509,May 2026,Stable,Private,Yes,55,8,3.4,1,1
+510,Nov 2026,Stable,Private,Yes,40,5,3.4,1,1
+511,Jul 2025,Unstable,Medicaid / Medicare,Yes,55,2,4.3,5,0
+512,Feb 2025,Stable,Medicaid / Medicare,Yes,33,6,2.6,3,1
+513,Feb 2026,Unstable,Private,No,39,9,3.2,0,1
+514,Mar 2025,Unstable,Medicaid / Medicare,Yes,28,7,2.7,0,1
+515,Mar 2026,Experiencing homelessness,Medicaid / Medicare,No,44,8,4.2,4,0
+516,Apr 2026,Stable,Private,No,37,5,2.9,2,1
+517,Feb 2026,Stable,Medicaid / Medicare,No,26,2,2.5,2,1
+518,Sep 2025,Stable,Private,No,40,8,4.4,0,1
+519,May 2026,Stable,Uninsured,No,37,6,3.1,2,0
+520,Mar 2025,Stable,Private,No,32,5,3.5,1,1
+521,Feb 2025,Stable,Medicaid / Medicare,No,77,1,4.2,3,1
+522,Mar 2026,Stable,Medicaid / Medicare,No,61,6,3.8,2,1
+523,Feb 2026,Stable,Medicaid / Medicare,No,38,10,2.9,0,1
+524,Oct 2026,Unstable,Medicaid / Medicare,No,30,6,3.4,3,1
+525,Nov 2026,Experiencing homelessness,Private,Yes,56,0,4.0,3,0
+526,Jul 2025,Unstable,Private,No,28,4,3.7,3,1
+527,Feb 2026,Experiencing homelessness,Medicaid / Medicare,No,57,5,4.7,5,1
+528,Mar 2026,Unstable,Private,Yes,35,7,3.2,1,1
+529,Jan 2026,Stable,Private,No,42,4,2.4,0,1
+530,Jul 2026,Stable,Private,No,47,5,4.4,1,1
+531,Aug 2025,Unstable,Uninsured,Yes,53,7,2.5,2,1
+532,Feb 2026,Stable,Uninsured,No,53,7,3.4,2,1
+533,Jul 2026,Stable,Medicaid / Medicare,No,71,6,2.4,2,1
+534,Oct 2025,Experiencing homelessness,Medicaid / Medicare,Yes,43,5,1.7,2,1
+535,Aug 2025,Experiencing homelessness,Medicaid / Medicare,No,43,4,2.7,2,1
+536,Mar 2026,Stable,Private,Yes,38,5,2.3,0,1
+537,Jan 2025,Stable,Private,Yes,41,5,3.9,0,1
+538,Apr 2025,Stable,Medicaid / Medicare,No,50,5,2.8,1,1
+539,Nov 2026,Stable,Medicaid / Medicare,No,36,8,4.9,2,1
+540,Aug 2026,Stable,Uninsured,No,18,3,2.9,6,1
+541,Oct 2026,Unstable,Private,No,30,6,2.5,1,1
+542,Jul 2025,Unstable,Medicaid / Medicare,No,49,3,3.8,0,1
+543,Jun 2026,Unstable,Medicaid / Medicare,No,52,10,3.8,4,1
+544,Jul 2025,Experiencing homelessness,Medicaid / Medicare,Yes,36,5,1.8,2,1
+545,Nov 2025,Unstable,Uninsured,No,43,6,3.0,0,1
+546,Jun 2025,Stable,Uninsured,Yes,41,2,5.7,0,1
+547,May 2026,Experiencing homelessness,Medicaid / Medicare,No,50,4,1.7,3,1
+548,Sep 2026,Unstable,Uninsured,No,53,5,4.2,3,0
+549,Aug 2026,Unstable,Private,No,29,7,4.5,2,1
+550,May 2026,Stable,Medicaid / Medicare,No,43,3,2.8,3,1
+551,Aug 2026,Experiencing homelessness,Medicaid / Medicare,No,18,8,2.2,2,1
+552,May 2025,Unstable,Uninsured,No,47,4,3.8,1,1
+553,Jul 2026,Stable,Medicaid / Medicare,Yes,38,8,3.1,1,1
+554,Nov 2026,Stable,Private,No,39,7,3.7,3,1
+555,Dec 2025,Stable,Private,No,60,8,3.7,1,1
+556,Feb 2026,Unstable,Private,No,27,4,1.7,2,1
+557,Jul 2025,Unstable,Private,Yes,23,6,3.0,0,1
+558,Aug 2025,Stable,Medicaid / Medicare,Yes,60,1,4.4,2,1
+559,Dec 2026,Unstable,Private,Yes,37,5,5.0,0,0
+560,Oct 2025,Stable,Medicaid / Medicare,No,59,5,3.4,2,1
+561,Nov 2026,Stable,Private,No,19,8,1.8,2,1
+562,Oct 2025,Stable,Medicaid / Medicare,No,21,7,3.1,2,1
+563,Oct 2025,Unstable,Private,No,69,2,2.3,1,1
+564,Jun 2025,Stable,Uninsured,No,28,2,2.5,1,1
+565,Oct 2026,Stable,Medicaid / Medicare,Yes,57,1,2.9,0,1
+566,Jun 2026,Stable,Uninsured,Yes,56,4,4.2,1,0
+567,Feb 2026,Stable,Private,Yes,50,3,4.4,2,1
+568,Jun 2026,Stable,Uninsured,Yes,51,6,2.1,0,1
+569,Aug 2026,Stable,Private,Yes,56,6,1.7,2,1
+570,Aug 2026,Stable,Medicaid / Medicare,Yes,57,3,2.9,3,1
+571,Oct 2026,Stable,Private,Yes,34,6,4.3,1,1
+572,Nov 2025,Stable,Medicaid / Medicare,Yes,29,2,3.1,0,1
+573,Jan 2026,Stable,Uninsured,No,43,6,2.0,3,1
+574,Dec 2026,Stable,Uninsured,Yes,43,8,3.6,4,1
+575,Sep 2026,Stable,Medicaid / Medicare,No,59,6,4.2,2,1
+576,Apr 2026,Experiencing homelessness,Private,Yes,44,6,3.4,0,1
+577,Dec 2025,Unstable,Medicaid / Medicare,No,40,1,4.2,0,0
+578,Feb 2025,Unstable,Medicaid / Medicare,No,57,4,2.5,0,1
+579,Jul 2026,Stable,Private,No,61,4,5.3,4,1
+580,Apr 2025,Stable,Uninsured,Yes,63,5,2.0,0,1
+581,Oct 2025,Stable,Medicaid / Medicare,No,37,9,3.9,2,1
+582,Sep 2025,Stable,Medicaid / Medicare,Yes,61,6,2.3,2,1
+583,Mar 2025,Stable,Uninsured,No,31,7,4.5,2,0
+584,Feb 2026,Unstable,Medicaid / Medicare,No,53,6,2.2,3,1
+585,Dec 2025,Stable,Private,No,36,14,3.3,3,1
+586,Apr 2025,Experiencing homelessness,Private,No,61,7,2.8,0,1
+587,Nov 2026,Unstable,Uninsured,Yes,37,1,4.3,3,0
+588,Jan 2026,Stable,Medicaid / Medicare,No,34,3,2.3,5,0
+589,Dec 2025,Stable,Uninsured,No,42,2,3.2,1,0
+590,Dec 2026,Stable,Medicaid / Medicare,Yes,41,6,4.0,1,1
+591,Sep 2025,Unstable,Uninsured,No,50,1,2.7,1,0
+592,May 2026,Unstable,Uninsured,No,27,2,4.0,0,1
+593,Nov 2025,Stable,Private,No,46,7,3.5,4,1
+594,Apr 2026,Unstable,Medicaid / Medicare,No,49,3,2.0,0,1
+595,Dec 2026,Stable,Medicaid / Medicare,No,57,4,2.8,4,1
+596,Jul 2025,Stable,Uninsured,No,30,7,4.3,3,1
+597,Aug 2026,Stable,Private,Yes,52,1,3.4,4,0
+598,Apr 2025,Stable,Medicaid / Medicare,Yes,40,5,2.4,2,1
+599,Apr 2026,Stable,Medicaid / Medicare,No,51,6,4.7,1,1
+600,Feb 2026,Experiencing homelessness,Private,Yes,30,5,3.5,2,1
+601,Feb 2026,Stable,Medicaid / Medicare,Yes,48,4,4.1,0,1
+602,Dec 2025,Stable,Uninsured,Yes,30,3,3.4,1,1
+603,Oct 2025,Unstable,Medicaid / Medicare,Yes,52,4,3.3,1,1
+604,Jun 2026,Experiencing homelessness,Medicaid / Medicare,Yes,18,5,3.7,4,0
+605,Jun 2025,Stable,Private,No,40,4,3.9,3,1
+606,Dec 2026,Stable,Uninsured,Yes,52,6,4.1,0,1
+607,Feb 2025,Experiencing homelessness,Private,Yes,46,6,2.7,1,1
+608,Dec 2025,Experiencing homelessness,Medicaid / Medicare,Yes,34,1,2.9,4,0
+609,Oct 2025,Stable,Medicaid / Medicare,Yes,33,11,4.8,3,1
+610,Feb 2025,Experiencing homelessness,Private,No,37,7,2.4,2,1
+611,Jan 2025,Unstable,Medicaid / Medicare,Yes,43,0,2.5,0,0
+612,Jun 2026,Stable,Uninsured,Yes,78,3,1.9,1,1
+613,Nov 2026,Unstable,Medicaid / Medicare,No,48,6,3.6,2,1
+614,Feb 2025,Unstable,Medicaid / Medicare,Yes,64,6,3.6,0,1
+615,Dec 2026,Unstable,Medicaid / Medicare,Yes,46,7,4.0,3,1
+616,May 2025,Unstable,Uninsured,Yes,68,3,3.8,0,0
+617,Dec 2025,Stable,Medicaid / Medicare,Yes,46,2,3.8,0,0
+618,Aug 2026,Stable,Medicaid / Medicare,No,61,3,3.2,2,1
+619,Jul 2026,Unstable,Private,No,29,6,2.7,1,1
+620,Dec 2026,Unstable,Medicaid / Medicare,No,30,8,3.2,0,1
+621,Nov 2025,Stable,Medicaid / Medicare,No,35,1,4.1,0,1
+622,May 2025,Unstable,Medicaid / Medicare,No,48,3,3.5,0,1
+623,Dec 2026,Stable,Medicaid / Medicare,Yes,37,9,3.7,2,0
+624,Jul 2025,Stable,Uninsured,Yes,56,4,1.7,3,1
+625,Oct 2025,Experiencing homelessness,Medicaid / Medicare,No,64,4,3.5,0,1
+626,Nov 2026,Unstable,Medicaid / Medicare,No,59,6,2.0,3,1
+627,Nov 2026,Stable,Medicaid / Medicare,Yes,39,3,3.1,1,1
+628,Feb 2026,Unstable,Private,Yes,66,6,5.0,3,1
+629,Oct 2025,Stable,Private,Yes,39,8,3.4,0,1
+630,Sep 2026,Unstable,Uninsured,No,57,7,2.7,1,1
+631,Mar 2026,Experiencing homelessness,Private,Yes,45,6,4.1,2,1
+632,Sep 2026,Stable,Medicaid / Medicare,No,42,6,3.1,0,1
+633,Apr 2025,Unstable,Private,No,28,6,3.7,4,1
+634,Mar 2025,Experiencing homelessness,Medicaid / Medicare,Yes,50,4,2.9,0,1
+635,Dec 2026,Stable,Uninsured,No,65,4,3.9,4,1
+636,Apr 2026,Stable,Private,No,51,3,3.7,2,1
+637,Jul 2026,Stable,Medicaid / Medicare,No,49,6,3.7,1,1
+638,Sep 2026,Stable,Medicaid / Medicare,Yes,45,5,3.4,3,0
+639,Oct 2025,Stable,Medicaid / Medicare,Yes,45,3,2.7,2,1
+640,Apr 2026,Stable,Uninsured,No,42,8,5.3,1,1
+641,Jul 2026,Unstable,Medicaid / Medicare,No,18,5,3.1,1,1
+642,Apr 2026,Stable,Uninsured,Yes,40,9,2.6,3,1
+643,Nov 2026,Stable,Medicaid / Medicare,No,25,2,4.9,1,0
+644,Nov 2025,Stable,Medicaid / Medicare,Yes,44,6,3.4,0,1
+645,Feb 2026,Experiencing homelessness,Uninsured,No,51,7,2.8,0,1
+646,Oct 2025,Stable,Uninsured,Yes,28,1,3.1,5,1
+647,Apr 2025,Stable,Private,No,39,4,3.1,2,1
+648,Apr 2026,Stable,Medicaid / Medicare,No,38,6,3.3,1,1
+649,Feb 2026,Stable,Private,No,46,1,1.9,1,1
+650,Mar 2025,Experiencing homelessness,Medicaid / Medicare,No,61,2,3.6,3,0
+651,Jan 2025,Stable,Medicaid / Medicare,Yes,37,6,3.1,0,1
+652,Jul 2026,Unstable,Private,No,48,5,2.8,2,1
+653,Feb 2025,Stable,Medicaid / Medicare,Yes,60,8,3.7,0,1
+654,Feb 2026,Experiencing homelessness,Uninsured,No,51,6,3.4,1,1
+655,Feb 2025,Stable,Uninsured,No,46,7,4.3,1,1
+656,Feb 2025,Stable,Medicaid / Medicare,Yes,70,6,3.0,0,1
+657,Mar 2026,Stable,Medicaid / Medicare,Yes,31,6,2.4,0,1
+658,Dec 2025,Stable,Medicaid / Medicare,No,30,5,2.9,0,1
+659,Jan 2026,Stable,Uninsured,Yes,28,6,3.0,2,1
+660,Oct 2025,Stable,Medicaid / Medicare,Yes,56,5,3.2,2,1
+661,Dec 2026,Experiencing homelessness,Uninsured,No,40,3,3.2,2,1
+662,Apr 2025,Stable,Private,Yes,41,8,2.5,0,1
+663,Aug 2026,Stable,Private,No,35,7,4.5,2,1
+664,Mar 2026,Stable,Medicaid / Medicare,No,56,2,1.7,1,1
+665,May 2025,Unstable,Private,No,65,5,2.3,1,1
+666,Jan 2026,Stable,Private,Yes,46,6,4.8,0,1
+667,Aug 2026,Stable,Medicaid / Medicare,No,65,10,1.8,2,1
+668,Dec 2026,Stable,Uninsured,Yes,46,3,4.2,0,1
+669,Jun 2025,Stable,Uninsured,No,55,6,2.4,0,1
+670,Apr 2025,Experiencing homelessness,Private,No,43,9,4.1,1,1
+671,May 2026,Unstable,Private,Yes,33,1,5.8,1,0
+672,Feb 2026,Experiencing homelessness,Private,Yes,58,5,3.7,0,0
+673,Apr 2026,Unstable,Medicaid / Medicare,Yes,65,7,2.5,0,1
+674,Mar 2025,Stable,Medicaid / Medicare,No,64,5,4.9,3,1
+675,Apr 2025,Unstable,Uninsured,Yes,58,10,3.3,0,1
+676,Nov 2026,Unstable,Medicaid / Medicare,Yes,61,8,4.4,3,1
+677,Nov 2025,Stable,Medicaid / Medicare,Yes,50,7,4.0,2,1
+678,Jun 2026,Unstable,Private,Yes,43,9,1.9,1,1
+679,Feb 2025,Stable,Medicaid / Medicare,No,36,9,2.8,4,1
+680,Jul 2026,Stable,Uninsured,No,29,5,5.3,3,0
+681,Apr 2026,Stable,Medicaid / Medicare,No,22,6,3.1,1,0
+682,Sep 2025,Stable,Medicaid / Medicare,Yes,28,6,3.3,0,0
+683,Jan 2025,Experiencing homelessness,Medicaid / Medicare,No,18,4,3.8,0,1
+684,Aug 2026,Stable,Medicaid / Medicare,No,49,6,2.6,2,1
+685,Aug 2026,Unstable,Private,Yes,58,4,1.7,3,0
+686,Feb 2025,Unstable,Private,No,67,0,1.7,2,1
+687,Jul 2025,Stable,Medicaid / Medicare,No,60,2,3.3,0,0
+688,Jun 2025,Unstable,Private,Yes,41,2,4.1,1,1
+689,Jan 2026,Stable,Private,Yes,55,5,3.9,1,1
+690,Apr 2025,Stable,Private,Yes,53,4,3.0,0,1
+691,Aug 2026,Stable,Medicaid / Medicare,Yes,24,3,3.0,3,1
+692,Jul 2025,Stable,Medicaid / Medicare,Yes,56,10,3.7,1,1
+693,Oct 2026,Unstable,Medicaid / Medicare,Yes,33,6,4.1,3,0
+694,Oct 2025,Stable,Private,No,43,9,3.7,2,1
+695,May 2025,Unstable,Medicaid / Medicare,No,61,8,2.7,1,1
+696,Mar 2025,Unstable,Private,Yes,56,3,4.1,0,1
+697,Jul 2026,Stable,Medicaid / Medicare,Yes,62,11,3.9,2,1
+698,May 2026,Stable,Private,Yes,53,5,4.6,3,1
+699,Oct 2025,Unstable,Medicaid / Medicare,No,61,6,2.3,1,1
+700,Jul 2026,Stable,Private,No,48,8,2.8,3,1
+701,Jan 2026,Stable,Medicaid / Medicare,No,43,10,2.3,3,1
+702,Oct 2025,Experiencing homelessness,Medicaid / Medicare,Yes,48,5,2.8,3,1
+703,Nov 2026,Stable,Medicaid / Medicare,No,65,3,3.4,2,1
+704,May 2026,Unstable,Uninsured,Yes,47,5,3.6,0,1
+705,Oct 2026,Stable,Private,Yes,31,4,3.3,2,1
+706,Aug 2025,Stable,Medicaid / Medicare,No,42,10,3.3,3,1
+707,Mar 2025,Stable,Medicaid / Medicare,No,75,7,2.9,0,1
+708,Feb 2026,Experiencing homelessness,Uninsured,No,62,7,3.9,4,0
+709,Oct 2025,Experiencing homelessness,Medicaid / Medicare,No,45,6,4.1,0,1
+710,Mar 2025,Stable,Medicaid / Medicare,No,20,4,3.9,0,0
+711,Jan 2025,Experiencing homelessness,Medicaid / Medicare,Yes,49,7,2.8,2,0
+712,Dec 2026,Stable,Uninsured,Yes,58,4,2.8,2,0
+713,Oct 2025,Stable,Private,No,18,3,3.8,0,1
+714,Apr 2025,Stable,Medicaid / Medicare,Yes,49,6,2.7,1,1
+715,Feb 2026,Stable,Private,No,54,3,3.9,1,0
+716,Dec 2025,Unstable,Medicaid / Medicare,No,45,2,3.3,3,0
+717,Apr 2026,Unstable,Medicaid / Medicare,No,55,5,3.2,0,1
+718,Apr 2025,Stable,Medicaid / Medicare,No,18,8,2.7,0,1
+719,Jan 2026,Unstable,Private,Yes,51,6,4.3,2,1
+720,Mar 2025,Unstable,Medicaid / Medicare,No,36,1,3.1,3,1
+721,Mar 2026,Unstable,Uninsured,No,58,5,3.0,1,1
+722,Feb 2026,Stable,Uninsured,No,52,6,3.7,1,1
+723,Sep 2025,Unstable,Medicaid / Medicare,Yes,28,4,3.4,5,1
+724,Dec 2026,Stable,Medicaid / Medicare,No,62,8,3.0,2,1
+725,Oct 2025,Stable,Medicaid / Medicare,No,30,7,3.6,2,1
+726,Jul 2025,Stable,Uninsured,No,40,6,4.2,2,1
+727,Mar 2025,Stable,Medicaid / Medicare,No,63,3,3.3,2,1
+728,Jul 2026,Stable,Private,Yes,33,3,3.8,1,1
+729,May 2025,Stable,Medicaid / Medicare,Yes,69,0,3.4,2,1
+730,Dec 2026,Unstable,Medicaid / Medicare,No,51,1,2.6,0,1
+731,Apr 2025,Stable,Medicaid / Medicare,No,57,5,4.0,2,1
+732,Jan 2026,Unstable,Uninsured,No,42,7,2.2,0,1
+733,Jan 2025,Unstable,Medicaid / Medicare,Yes,22,3,3.8,1,0
+734,Jan 2025,Unstable,Medicaid / Medicare,No,41,7,3.0,0,1
+735,Jul 2026,Unstable,Medicaid / Medicare,No,29,6,4.8,1,0
+736,Oct 2025,Stable,Private,No,38,9,3.5,4,1
+737,Dec 2026,Stable,Uninsured,No,51,4,3.6,1,1
+738,Dec 2025,Stable,Medicaid / Medicare,No,46,11,4.3,1,1
+739,Oct 2025,Stable,Private,No,31,6,3.4,0,1
+740,Sep 2025,Unstable,Uninsured,Yes,42,1,5.1,0,0
+741,Nov 2026,Stable,Private,No,56,7,5.4,1,1
+742,Sep 2025,Unstable,Medicaid / Medicare,No,54,5,3.0,1,1
+743,Sep 2025,Stable,Private,No,37,4,2.3,1,1
+744,Jan 2026,Stable,Medicaid / Medicare,Yes,50,4,3.4,0,1
+745,Feb 2025,Stable,Medicaid / Medicare,No,47,8,2.3,0,1
+746,Feb 2025,Stable,Medicaid / Medicare,No,34,4,3.5,2,1
+747,Mar 2025,Stable,Private,Yes,24,0,4.4,2,0
+748,May 2026,Stable,Medicaid / Medicare,No,26,9,2.9,0,1
+749,Apr 2026,Experiencing homelessness,Uninsured,No,61,6,3.4,2,0
+750,Dec 2025,Stable,Private,Yes,62,5,2.4,1,1
+751,Jul 2025,Experiencing homelessness,Uninsured,Yes,63,5,3.7,4,0
+752,Mar 2025,Unstable,Uninsured,Yes,26,9,3.1,0,1
+753,Nov 2026,Stable,Medicaid / Medicare,No,54,0,3.4,1,1
+754,Feb 2025,Unstable,Medicaid / Medicare,No,35,6,3.2,3,0
+755,Jun 2025,Experiencing homelessness,Uninsured,Yes,38,8,2.3,1,1
+756,Aug 2025,Stable,Medicaid / Medicare,Yes,40,6,4.4,3,0
+757,Jan 2026,Stable,Medicaid / Medicare,No,61,8,2.7,4,1
+758,Oct 2025,Unstable,Private,Yes,23,3,3.5,0,1
+759,May 2025,Experiencing homelessness,Medicaid / Medicare,No,37,8,3.1,3,1
+760,Nov 2026,Unstable,Private,No,56,4,3.7,1,0
+761,Sep 2026,Stable,Private,Yes,36,4,2.7,0,1
+762,Jul 2026,Experiencing homelessness,Private,No,54,4,3.0,1,1
+763,Dec 2026,Stable,Medicaid / Medicare,No,36,3,2.6,0,1
+764,Jan 2026,Stable,Private,No,59,0,3.4,0,1
+765,Sep 2025,Unstable,Private,Yes,49,6,3.4,0,1
+766,Jun 2026,Stable,Private,Yes,57,7,3.3,1,1
+767,Jul 2026,Stable,Private,No,41,3,3.4,1,1
+768,Jan 2026,Stable,Medicaid / Medicare,Yes,56,7,3.4,2,1
+769,Nov 2025,Stable,Medicaid / Medicare,No,29,4,3.9,2,1
+770,Oct 2025,Stable,Medicaid / Medicare,Yes,21,3,3.5,3,1
+771,Nov 2026,Stable,Private,No,21,2,4.2,0,1
+772,May 2025,Unstable,Medicaid / Medicare,No,42,7,2.6,3,1
+773,Nov 2025,Stable,Medicaid / Medicare,No,36,8,3.3,2,1
+774,Oct 2026,Stable,Private,No,26,5,2.8,5,1
+775,Jun 2026,Experiencing homelessness,Medicaid / Medicare,No,25,1,2.5,2,1
+776,Jun 2025,Stable,Private,Yes,44,2,2.9,2,1
+777,Oct 2025,Stable,Private,No,63,0,3.4,1,1
+778,Feb 2025,Stable,Uninsured,No,45,2,3.1,2,0
+779,Aug 2025,Experiencing homelessness,Medicaid / Medicare,No,54,10,3.2,4,0
+780,Aug 2026,Stable,Uninsured,Yes,39,8,3.0,2,0
+781,Oct 2025,Experiencing homelessness,Medicaid / Medicare,Yes,61,7,3.7,0,1
+782,Nov 2025,Unstable,Medicaid / Medicare,No,56,8,4.4,2,1
+783,Nov 2025,Experiencing homelessness,Medicaid / Medicare,No,63,9,2.4,0,1
+784,May 2026,Stable,Medicaid / Medicare,No,22,3,4.1,2,1
+785,Sep 2025,Experiencing homelessness,Uninsured,Yes,66,10,4.1,0,1
+786,Feb 2025,Unstable,Medicaid / Medicare,Yes,57,5,5.0,5,1
+787,Mar 2025,Experiencing homelessness,Private,No,40,7,2.1,2,1
+788,Aug 2026,Stable,Private,No,39,5,3.9,2,1
+789,Mar 2026,Stable,Private,Yes,66,2,4.8,0,0
+790,Jul 2025,Stable,Private,No,28,4,4.1,3,1
+791,Feb 2026,Stable,Medicaid / Medicare,Yes,60,10,2.4,1,1
+792,Aug 2025,Unstable,Medicaid / Medicare,Yes,38,4,1.8,2,1
+793,Apr 2026,Unstable,Uninsured,No,65,3,2.9,2,0
+794,Mar 2025,Unstable,Medicaid / Medicare,No,31,0,3.6,1,0
+795,May 2026,Unstable,Uninsured,No,35,5,3.3,0,1
+796,Feb 2025,Stable,Private,No,47,3,3.6,0,1
+797,Oct 2026,Experiencing homelessness,Uninsured,Yes,70,5,3.2,0,1
+798,Jul 2025,Stable,Private,No,61,8,2.1,3,1
+799,Feb 2025,Experiencing homelessness,Private,Yes,40,6,2.5,1,1
+800,Mar 2025,Unstable,Uninsured,No,64,7,3.5,1,1
+801,Jan 2026,Stable,Private,Yes,54,2,4.3,2,1
+802,Nov 2025,Experiencing homelessness,Uninsured,No,44,5,3.4,1,1
+803,Nov 2026,Experiencing homelessness,Private,No,70,2,3.2,5,1
+804,Oct 2025,Stable,Uninsured,Yes,30,2,3.9,2,0
+805,Dec 2026,Unstable,Private,Yes,28,4,4.0,4,1
+806,Oct 2025,Unstable,Medicaid / Medicare,Yes,36,6,1.9,0,1
+807,Feb 2025,Stable,Medicaid / Medicare,Yes,47,6,2.8,2,1
+808,Dec 2025,Stable,Private,Yes,38,8,1.7,1,1
+809,Apr 2025,Stable,Uninsured,Yes,47,3,3.3,2,1
+810,Apr 2026,Unstable,Medicaid / Medicare,Yes,64,2,2.0,4,0
+811,Jan 2026,Stable,Medicaid / Medicare,No,62,8,2.7,0,1
+812,Mar 2025,Stable,Uninsured,Yes,49,6,3.8,1,1
+813,Jul 2026,Unstable,Uninsured,Yes,25,6,2.1,1,1
+814,Aug 2026,Stable,Medicaid / Medicare,No,60,5,5.0,0,1
+815,Jan 2026,Stable,Medicaid / Medicare,Yes,49,6,4.4,2,1
+816,May 2025,Stable,Uninsured,No,56,2,3.5,3,1
+817,Apr 2025,Stable,Uninsured,No,57,7,4.8,2,1
+818,Sep 2025,Stable,Private,No,51,2,4.2,1,0
+819,Feb 2025,Unstable,Private,Yes,50,5,1.7,3,1
+820,May 2026,Stable,Medicaid / Medicare,Yes,43,8,3.5,2,1
+821,Apr 2025,Stable,Medicaid / Medicare,No,47,1,3.3,5,1
+822,Dec 2026,Experiencing homelessness,Medicaid / Medicare,Yes,30,3,1.8,0,1
+823,May 2025,Stable,Medicaid / Medicare,No,51,0,3.9,3,1
+824,Apr 2025,Stable,Uninsured,Yes,64,7,3.5,3,1
+825,Apr 2025,Stable,Private,No,65,5,3.1,0,1
+826,Oct 2026,Stable,Private,No,39,2,2.6,4,1
+827,Jan 2026,Experiencing homelessness,Private,No,56,3,1.9,1,1
+828,May 2025,Experiencing homelessness,Medicaid / Medicare,No,48,6,4.1,1,0
+829,Nov 2026,Unstable,Medicaid / Medicare,No,25,3,3.3,0,1
+830,Feb 2026,Stable,Medicaid / Medicare,No,31,3,3.3,0,0
+831,Jun 2026,Stable,Medicaid / Medicare,No,50,7,3.5,1,1
+832,Dec 2025,Stable,Private,No,57,8,4.1,3,1
+833,Oct 2025,Unstable,Uninsured,Yes,34,0,2.5,3,1
+834,Jun 2025,Unstable,Private,Yes,45,6,3.1,2,1
+835,Jun 2025,Experiencing homelessness,Medicaid / Medicare,Yes,56,8,4.0,1,1
+836,Nov 2025,Stable,Medicaid / Medicare,No,60,5,3.3,0,1
+837,Jul 2025,Stable,Uninsured,Yes,56,3,3.6,1,1
+838,Feb 2025,Unstable,Medicaid / Medicare,Yes,47,7,3.3,0,0
+839,Jul 2025,Stable,Medicaid / Medicare,No,28,6,2.9,2,1
+840,Jan 2026,Experiencing homelessness,Medicaid / Medicare,Yes,45,7,4.2,0,0
+841,Feb 2026,Stable,Private,No,27,2,4.0,0,1
+842,Feb 2026,Unstable,Private,Yes,43,7,4.1,2,1
+843,Jun 2026,Unstable,Uninsured,Yes,42,6,2.7,1,1
+844,Jan 2026,Experiencing homelessness,Uninsured,No,27,5,3.6,3,1
+845,Jul 2025,Unstable,Uninsured,No,53,2,3.7,0,1
+846,Oct 2025,Stable,Medicaid / Medicare,Yes,49,9,3.7,4,1
+847,Sep 2026,Stable,Medicaid / Medicare,Yes,30,5,4.2,1,1
+848,Aug 2025,Stable,Private,No,55,4,2.7,0,1
+849,Jun 2026,Stable,Private,No,59,5,4.1,1,1
+850,Mar 2025,Unstable,Medicaid / Medicare,Yes,61,5,3.7,3,1
+851,Aug 2026,Stable,Medicaid / Medicare,Yes,61,2,3.1,2,1
+852,Oct 2025,Stable,Uninsured,No,37,9,2.4,1,1
+853,Dec 2025,Stable,Uninsured,Yes,40,7,2.4,2,1
+854,Jul 2025,Stable,Medicaid / Medicare,Yes,49,5,4.3,1,0
+855,Jun 2026,Stable,Private,No,63,1,3.1,2,1
+856,Jun 2025,Stable,Medicaid / Medicare,Yes,64,4,4.1,3,1
+857,Aug 2026,Experiencing homelessness,Medicaid / Medicare,Yes,60,6,3.7,0,1
+858,Dec 2026,Stable,Medicaid / Medicare,No,60,9,3.2,1,1
+859,Oct 2025,Stable,Private,No,54,4,4.1,3,1
+860,Nov 2026,Stable,Uninsured,Yes,54,7,1.7,0,1
+861,Mar 2025,Stable,Medicaid / Medicare,Yes,37,5,3.0,1,0
+862,Feb 2025,Stable,Medicaid / Medicare,Yes,51,6,2.5,2,1
+863,May 2025,Unstable,Medicaid / Medicare,Yes,58,5,3.3,1,1
+864,May 2025,Stable,Medicaid / Medicare,No,49,6,4.9,0,1
+865,Dec 2025,Unstable,Medicaid / Medicare,No,56,5,4.0,0,1
+866,Dec 2026,Experiencing homelessness,Uninsured,No,68,5,3.1,1,1
+867,Dec 2026,Experiencing homelessness,Medicaid / Medicare,No,40,6,2.2,0,1
+868,Jan 2025,Unstable,Medicaid / Medicare,Yes,44,6,2.9,1,1
+869,Apr 2026,Stable,Medicaid / Medicare,Yes,67,0,4.3,3,1
+870,Apr 2025,Experiencing homelessness,Medicaid / Medicare,Yes,51,1,4.5,3,0
+871,Feb 2025,Stable,Medicaid / Medicare,No,59,8,4.3,0,0
+872,Dec 2026,Stable,Medicaid / Medicare,No,24,1,2.7,3,1
+873,Nov 2025,Unstable,Medicaid / Medicare,No,31,5,2.6,2,1
+874,Sep 2026,Unstable,Medicaid / Medicare,No,18,7,3.8,0,1
+875,May 2026,Experiencing homelessness,Medicaid / Medicare,No,45,4,3.6,3,1
+876,Jul 2025,Experiencing homelessness,Private,No,22,5,2.5,0,1
+877,Nov 2026,Experiencing homelessness,Uninsured,No,19,1,4.8,1,1
+878,Feb 2026,Stable,Medicaid / Medicare,Yes,42,3,4.2,3,0
+879,Sep 2025,Stable,Uninsured,No,50,0,4.1,1,0
+880,Nov 2025,Unstable,Medicaid / Medicare,Yes,64,0,4.1,3,0
+881,May 2025,Unstable,Medicaid / Medicare,Yes,48,8,3.8,0,1
+882,Nov 2025,Stable,Medicaid / Medicare,Yes,47,3,3.5,0,1
+883,Jan 2025,Stable,Medicaid / Medicare,No,39,2,5.6,0,0
+884,Jan 2025,Stable,Medicaid / Medicare,No,50,5,5.0,2,0
+885,Apr 2026,Stable,Medicaid / Medicare,Yes,35,3,2.4,1,1
+886,Oct 2025,Unstable,Medicaid / Medicare,Yes,47,8,3.9,0,1
+887,Nov 2025,Unstable,Medicaid / Medicare,Yes,51,9,2.9,1,1
+888,Nov 2026,Stable,Medicaid / Medicare,Yes,51,4,1.8,3,1
+889,Jun 2025,Stable,Uninsured,No,62,2,3.6,2,1
+890,Feb 2025,Stable,Uninsured,No,29,3,2.4,1,0
+891,Apr 2026,Experiencing homelessness,Private,No,64,9,3.3,3,1
+892,Apr 2025,Experiencing homelessness,Medicaid / Medicare,No,18,0,3.1,1,0
+893,Oct 2026,Stable,Medicaid / Medicare,No,61,7,1.9,0,1
+894,Dec 2026,Stable,Medicaid / Medicare,Yes,28,6,1.8,2,1
+895,Oct 2026,Unstable,Medicaid / Medicare,No,25,0,3.9,3,1
+896,Oct 2026,Stable,Private,Yes,35,4,4.0,3,0
+897,Oct 2025,Stable,Medicaid / Medicare,No,42,3,3.2,2,1
+898,Jun 2026,Unstable,Private,No,75,5,3.7,1,1
+899,Mar 2026,Stable,Private,Yes,53,8,4.8,1,1
+900,Mar 2026,Stable,Uninsured,No,51,4,2.4,2,1
+901,Mar 2025,Unstable,Medicaid / Medicare,Yes,21,1,4.0,2,1
+902,Nov 2025,Unstable,Medicaid / Medicare,Yes,49,6,2.8,1,0
+903,Feb 2025,Experiencing homelessness,Uninsured,Yes,65,5,4.8,5,1
+904,Nov 2025,Stable,Private,No,47,8,3.7,1,1
+905,Mar 2025,Experiencing homelessness,Private,No,43,7,3.1,2,1
+906,Dec 2026,Stable,Private,No,26,3,3.5,1,1
+907,Dec 2026,Stable,Private,No,31,6,3.4,2,1
+908,Dec 2026,Stable,Medicaid / Medicare,No,43,6,2.4,2,1
+909,Jul 2026,Unstable,Uninsured,Yes,54,2,4.4,0,0
+910,Apr 2025,Unstable,Medicaid / Medicare,Yes,34,2,2.2,1,1
+911,Nov 2026,Unstable,Medicaid / Medicare,No,48,10,3.6,1,1
+912,Jul 2026,Stable,Medicaid / Medicare,Yes,61,11,2.6,2,1
+913,Oct 2026,Stable,Medicaid / Medicare,No,65,5,2.9,2,1
+914,Jun 2026,Stable,Medicaid / Medicare,No,49,4,2.8,2,1
+915,Jun 2026,Stable,Medicaid / Medicare,No,49,4,3.7,4,0
+916,Jun 2025,Stable,Medicaid / Medicare,No,28,6,4.1,3,1
+917,Oct 2025,Stable,Uninsured,No,57,3,4.2,0,1
+918,Nov 2025,Stable,Private,No,45,0,3.3,3,1
+919,Nov 2026,Experiencing homelessness,Private,No,41,7,2.4,0,1
+920,Oct 2026,Stable,Medicaid / Medicare,Yes,41,3,2.6,0,1
+921,Jan 2026,Stable,Medicaid / Medicare,Yes,32,4,2.7,2,0
+922,Jan 2025,Stable,Uninsured,No,57,5,3.5,3,1
+923,Jan 2025,Stable,Private,No,44,8,3.0,2,1
+924,May 2026,Stable,Medicaid / Medicare,Yes,59,4,2.4,1,1
+925,Oct 2026,Unstable,Medicaid / Medicare,Yes,41,4,3.7,2,1
+926,Jan 2025,Stable,Medicaid / Medicare,Yes,54,1,2.6,0,1
+927,Jul 2026,Stable,Medicaid / Medicare,Yes,34,3,2.8,1,1
+928,Sep 2026,Stable,Private,No,53,5,4.5,0,1
+929,Dec 2025,Stable,Private,No,66,4,2.9,2,1
+930,Apr 2026,Stable,Medicaid / Medicare,No,18,3,2.8,2,1
+931,Sep 2026,Unstable,Uninsured,No,42,5,2.3,1,1
+932,Feb 2025,Stable,Uninsured,Yes,61,6,4.8,0,1
+933,Sep 2026,Unstable,Private,Yes,46,8,2.4,2,1
+934,Jan 2025,Stable,Private,Yes,57,4,4.5,1,1
+935,May 2026,Experiencing homelessness,Uninsured,Yes,49,6,4.2,1,1
+936,Jun 2025,Stable,Uninsured,No,37,6,3.8,3,0
+937,Jan 2026,Experiencing homelessness,Uninsured,No,27,7,3.2,1,1
+938,May 2026,Unstable,Medicaid / Medicare,Yes,29,0,4.4,3,0
+939,Jan 2026,Unstable,Uninsured,No,56,5,3.5,0,1
+940,Jul 2026,Stable,Medicaid / Medicare,Yes,43,2,3.5,4,1
+941,Sep 2026,Experiencing homelessness,Medicaid / Medicare,Yes,55,4,3.6,2,1
+942,May 2025,Unstable,Private,No,27,8,2.8,2,1
+943,Apr 2025,Stable,Medicaid / Medicare,No,38,6,3.9,4,1
+944,Feb 2026,Experiencing homelessness,Private,Yes,47,2,2.4,1,0
+945,Feb 2025,Stable,Medicaid / Medicare,Yes,39,7,3.3,3,1
+946,Sep 2025,Stable,Medicaid / Medicare,No,51,2,3.5,2,0
+947,Dec 2026,Unstable,Medicaid / Medicare,No,40,4,2.5,2,1
+948,Nov 2026,Unstable,Uninsured,No,44,6,4.1,2,1
+949,Nov 2025,Stable,Private,No,48,1,3.9,6,1
+950,Nov 2025,Stable,Private,No,64,8,3.0,1,1
+951,Dec 2025,Unstable,Uninsured,Yes,38,4,5.3,2,0
+952,May 2025,Stable,Medicaid / Medicare,Yes,68,1,3.1,2,1
+953,Aug 2025,Stable,Private,No,43,1,2.6,5,1
+954,Nov 2025,Experiencing homelessness,Private,Yes,51,7,4.2,2,1
+955,Nov 2025,Stable,Private,No,41,5,2.7,4,1
+956,Oct 2026,Stable,Medicaid / Medicare,Yes,46,4,2.4,2,1
+957,Dec 2026,Unstable,Medicaid / Medicare,No,52,3,3.4,2,1
+958,May 2025,Stable,Uninsured,No,45,9,1.9,3,1
+959,Aug 2025,Stable,Uninsured,No,40,9,3.6,2,1
+960,Jun 2026,Stable,Medicaid / Medicare,No,34,0,2.7,2,1
+961,Apr 2026,Unstable,Uninsured,Yes,59,7,3.6,1,1
+962,Jun 2025,Stable,Medicaid / Medicare,Yes,52,0,5.1,0,0
+963,Oct 2026,Experiencing homelessness,Private,Yes,40,3,3.2,0,1
+964,Apr 2026,Unstable,Private,No,18,4,3.3,3,1
+965,Jul 2026,Stable,Private,No,36,3,3.1,2,1
+966,Oct 2026,Stable,Private,No,50,7,3.0,1,1
+967,Jan 2025,Unstable,Uninsured,No,45,8,2.8,0,1
+968,Jun 2026,Stable,Medicaid / Medicare,No,57,1,2.8,2,1
+969,Dec 2025,Stable,Medicaid / Medicare,Yes,45,1,3.3,0,1
+970,Aug 2025,Stable,Medicaid / Medicare,No,62,3,4.8,0,1
+971,May 2025,Stable,Uninsured,No,26,2,2.4,2,1
+972,Nov 2026,Stable,Medicaid / Medicare,Yes,45,2,4.2,3,1
+973,Jul 2025,Unstable,Medicaid / Medicare,No,46,4,3.6,2,0
+974,Oct 2026,Stable,Private,Yes,30,3,4.6,1,1
+975,Sep 2025,Stable,Medicaid / Medicare,Yes,47,5,2.7,2,1
+976,Aug 2026,Stable,Medicaid / Medicare,No,63,1,2.7,0,1
+977,May 2026,Stable,Uninsured,No,55,7,3.4,1,1
+978,Nov 2026,Experiencing homelessness,Medicaid / Medicare,Yes,26,7,4.5,1,1
+979,Jul 2025,Unstable,Medicaid / Medicare,No,34,4,2.5,2,0
+980,Dec 2025,Stable,Uninsured,Yes,44,5,3.0,1,1
+981,Nov 2026,Unstable,Uninsured,No,61,5,1.7,0,1
+982,Dec 2026,Stable,Private,No,44,9,4.1,0,1
+983,Sep 2026,Stable,Medicaid / Medicare,No,41,10,2.8,1,1
+984,Apr 2025,Stable,Medicaid / Medicare,No,44,5,3.7,1,1
+985,Dec 2025,Unstable,Private,No,37,5,3.2,5,1
+986,Mar 2026,Unstable,Private,Yes,18,3,2.9,0,1
+987,Jan 2026,Stable,Medicaid / Medicare,No,35,6,4.5,3,1
+988,May 2025,Stable,Private,No,55,3,2.3,2,1
+989,Aug 2026,Unstable,Private,Yes,44,4,2.5,4,1
+990,Dec 2025,Unstable,Medicaid / Medicare,No,69,6,3.1,0,1
+991,Dec 2025,Experiencing homelessness,Medicaid / Medicare,No,47,9,2.5,2,1
+992,Feb 2025,Stable,Medicaid / Medicare,Yes,41,4,3.8,2,1
+993,Sep 2026,Unstable,Private,Yes,42,6,1.9,0,1
+994,Aug 2026,Experiencing homelessness,Medicaid / Medicare,No,32,5,4.8,3,0
+995,Feb 2025,Stable,Uninsured,No,56,5,4.7,1,1
+996,Aug 2025,Unstable,Medicaid / Medicare,No,62,1,4.3,1,1
+997,Jan 2026,Stable,Private,Yes,69,5,3.4,2,1
+998,Apr 2026,Unstable,Uninsured,Yes,48,6,2.0,1,1
+999,Jul 2025,Unstable,Medicaid / Medicare,Yes,32,3,3.9,0,1
+1000,Jan 2026,Stable,Medicaid / Medicare,No,37,2,3.1,4,0
+1001,Feb 2025,Unstable,Private,No,40,3,2.4,2,1
+1002,Aug 2026,Stable,Private,No,18,7,2.1,2,1
+1003,Apr 2025,Stable,Medicaid / Medicare,Yes,41,7,3.3,3,1
+1004,Jan 2025,Stable,Private,No,53,7,4.0,2,1
+1005,Mar 2025,Stable,Private,Yes,37,3,4.8,2,1
+1006,May 2026,Experiencing homelessness,Private,Yes,37,6,2.4,1,1
+1007,Dec 2026,Unstable,Uninsured,No,32,5,4.4,0,1
+1008,Jun 2026,Stable,Private,No,62,5,3.0,2,1
+1009,Jan 2025,Stable,Uninsured,Yes,39,2,2.5,0,0
+1010,Apr 2025,Unstable,Private,Yes,47,2,3.8,3,1
+1011,Jun 2026,Experiencing homelessness,Medicaid / Medicare,No,58,5,3.8,0,1
+1012,Apr 2026,Experiencing homelessness,Uninsured,No,41,4,3.9,0,1
+1013,Mar 2025,Stable,Uninsured,No,41,4,4.0,2,1
+1014,Sep 2025,Unstable,Medicaid / Medicare,Yes,58,6,2.1,1,1
+1015,Apr 2026,Stable,Private,No,41,1,4.1,2,1
+1016,Aug 2025,Stable,Medicaid / Medicare,No,40,6,3.8,0,1
+1017,Oct 2025,Stable,Private,Yes,52,4,3.2,0,1
+1018,Jun 2026,Stable,Private,No,54,2,4.4,1,1
+1019,Mar 2025,Stable,Private,Yes,38,6,4.2,3,1
+1020,Jan 2025,Unstable,Private,No,50,6,3.8,2,1
+1021,May 2025,Stable,Medicaid / Medicare,No,74,9,3.8,2,1
+1022,Nov 2025,Stable,Medicaid / Medicare,No,53,12,2.1,0,1
+1023,Nov 2026,Stable,Private,No,47,6,5.2,1,1
+1024,May 2025,Stable,Uninsured,No,59,9,4.1,0,1
+1025,Jan 2026,Stable,Medicaid / Medicare,No,55,7,3.3,1,1
+1026,Jun 2026,Unstable,Uninsured,Yes,61,3,4.5,3,0
+1027,Dec 2026,Unstable,Medicaid / Medicare,Yes,58,4,2.7,0,1
+1028,Feb 2026,Experiencing homelessness,Private,No,65,5,2.3,1,1
+1029,Jun 2026,Unstable,Medicaid / Medicare,Yes,57,4,2.7,6,0
+1030,Jun 2025,Unstable,Uninsured,Yes,45,7,3.6,4,1
+1031,Jun 2026,Stable,Uninsured,Yes,52,7,5.4,1,1
+1032,Apr 2025,Unstable,Medicaid / Medicare,Yes,38,3,3.0,2,1
+1033,Nov 2025,Unstable,Uninsured,Yes,45,9,2.4,0,1
+1034,Jul 2025,Stable,Medicaid / Medicare,Yes,62,7,2.7,2,1
+1035,Feb 2025,Stable,Uninsured,Yes,35,6,3.7,0,1
+1036,Aug 2025,Unstable,Medicaid / Medicare,No,46,4,4.4,2,1
+1037,Oct 2026,Stable,Medicaid / Medicare,No,31,7,3.3,1,1
+1038,Sep 2026,Stable,Medicaid / Medicare,No,21,8,3.7,0,1
+1039,Oct 2025,Stable,Uninsured,No,55,1,5.0,1,0
+1040,May 2025,Stable,Medicaid / Medicare,No,51,9,4.6,0,1
+1041,Jun 2025,Unstable,Private,No,27,4,3.5,0,1
+1042,Jun 2026,Unstable,Medicaid / Medicare,Yes,37,8,4.3,3,1
+1043,May 2025,Stable,Uninsured,No,30,7,4.8,3,1
+1044,Jan 2025,Stable,Private,No,52,4,2.5,2,1
+1045,Jul 2025,Experiencing homelessness,Medicaid / Medicare,Yes,54,5,4.8,1,1
+1046,Feb 2025,Unstable,Private,No,49,2,2.9,2,1
+1047,Feb 2025,Unstable,Medicaid / Medicare,Yes,51,0,1.9,1,1
+1048,Sep 2026,Stable,Uninsured,Yes,45,6,4.8,0,1
+1049,Nov 2025,Experiencing homelessness,Medicaid / Medicare,Yes,70,4,4.4,2,1
+1050,Aug 2026,Stable,Medicaid / Medicare,No,27,6,4.9,2,1
+1051,Mar 2025,Experiencing homelessness,Medicaid / Medicare,Yes,44,5,4.5,1,0
+1052,Jan 2026,Unstable,Uninsured,No,64,7,3.0,0,1
+1053,Mar 2026,Stable,Private,No,49,0,3.6,0,0
+1054,Apr 2026,Stable,Private,No,46,3,3.2,1,1
+1055,May 2025,Stable,Private,No,52,4,3.6,0,1
+1056,Jun 2026,Stable,Uninsured,Yes,49,7,2.8,4,1
+1057,Jul 2025,Stable,Medicaid / Medicare,No,37,5,3.8,2,1
+1058,Nov 2026,Stable,Medicaid / Medicare,No,67,3,3.8,3,0
+1059,Apr 2026,Stable,Private,Yes,21,8,4.0,4,1
+1060,Feb 2026,Stable,Medicaid / Medicare,No,53,4,2.7,4,1
+1061,Nov 2025,Stable,Uninsured,No,29,5,4.1,0,1
+1062,Jan 2026,Stable,Private,Yes,57,8,4.3,1,1
+1063,Jul 2025,Stable,Private,Yes,44,3,2.6,5,1
+1064,Mar 2026,Stable,Uninsured,Yes,34,5,2.4,2,0
+1065,Oct 2025,Stable,Medicaid / Medicare,No,59,1,2.2,1,0
+1066,May 2026,Experiencing homelessness,Medicaid / Medicare,No,18,3,3.4,3,1
+1067,May 2026,Unstable,Private,Yes,60,3,3.5,3,1
+1068,Mar 2025,Stable,Uninsured,No,60,6,3.8,0,1
+1069,Oct 2026,Unstable,Uninsured,No,34,9,3.8,1,1
+1070,Feb 2026,Stable,Private,Yes,45,5,4.0,2,0
+1071,Feb 2026,Experiencing homelessness,Uninsured,No,58,8,2.9,0,1
+1072,Mar 2025,Stable,Private,No,60,5,1.7,2,1
+1073,Oct 2026,Stable,Private,No,67,10,3.0,2,1
+1074,Apr 2026,Stable,Uninsured,Yes,45,7,2.5,0,1
+1075,Mar 2026,Unstable,Medicaid / Medicare,Yes,28,8,3.6,0,0
+1076,Apr 2025,Stable,Private,No,45,1,1.7,1,1
+1077,Jun 2025,Stable,Uninsured,No,42,9,2.6,3,1
+1078,Apr 2025,Stable,Medicaid / Medicare,No,56,6,2.8,0,1
+1079,Sep 2025,Stable,Medicaid / Medicare,Yes,33,4,2.8,2,1
+1080,May 2025,Stable,Medicaid / Medicare,No,55,1,4.8,2,1
+1081,Feb 2025,Stable,Uninsured,Yes,67,3,4.3,5,0
+1082,Feb 2026,Stable,Medicaid / Medicare,No,40,4,3.5,3,1
+1083,Apr 2026,Stable,Medicaid / Medicare,No,42,7,3.4,1,1
+1084,Jan 2025,Stable,Uninsured,No,32,6,1.7,2,1
+1085,Dec 2026,Experiencing homelessness,Medicaid / Medicare,Yes,44,7,2.9,3,0
+1086,Jan 2025,Experiencing homelessness,Private,Yes,60,8,2.7,0,1
+1087,Mar 2025,Unstable,Medicaid / Medicare,Yes,38,3,5.4,1,0
+1088,Aug 2026,Experiencing homelessness,Medicaid / Medicare,No,25,9,3.3,0,1
+1089,Nov 2026,Stable,Medicaid / Medicare,No,18,2,5.1,2,1
+1090,Sep 2026,Stable,Medicaid / Medicare,No,45,6,2.3,3,1
+1091,Feb 2025,Stable,Medicaid / Medicare,No,36,3,2.7,0,0
+1092,Aug 2026,Stable,Medicaid / Medicare,Yes,58,2,4.4,3,0
+1093,Jan 2025,Unstable,Private,No,52,5,4.1,3,0
+1094,May 2025,Experiencing homelessness,Private,No,42,10,3.7,3,1
+1095,Dec 2026,Stable,Medicaid / Medicare,Yes,70,2,2.6,3,1
+1096,Mar 2025,Stable,Medicaid / Medicare,Yes,40,8,2.6,0,1
+1097,Nov 2026,Unstable,Uninsured,Yes,39,5,3.0,2,0
+1098,May 2026,Unstable,Medicaid / Medicare,Yes,55,5,2.4,2,1
+1099,Apr 2026,Stable,Uninsured,Yes,24,6,5.0,0,0
+1100,Sep 2025,Stable,Private,No,76,6,2.8,2,1
+1101,Sep 2026,Experiencing homelessness,Private,Yes,42,8,3.7,1,1
+1102,Apr 2026,Stable,Medicaid / Medicare,No,58,6,3.6,4,1
+1103,Jan 2026,Stable,Private,Yes,44,6,3.6,0,1
+1104,Oct 2025,Stable,Private,Yes,39,7,4.2,0,1
+1105,Jun 2025,Stable,Uninsured,Yes,32,4,2.9,0,1
+1106,Feb 2025,Stable,Medicaid / Medicare,No,69,7,4.2,0,1
+1107,Dec 2025,Unstable,Uninsured,Yes,39,1,3.4,1,0
+1108,Apr 2026,Stable,Private,No,47,0,3.0,3,1
+1109,Mar 2026,Stable,Medicaid / Medicare,Yes,33,5,3.2,0,1
+1110,Dec 2025,Unstable,Private,Yes,37,3,2.7,0,1
+1111,Mar 2026,Unstable,Uninsured,No,38,3,3.7,1,1
+1112,Nov 2025,Unstable,Uninsured,No,52,8,3.5,0,1
+1113,May 2026,Stable,Medicaid / Medicare,No,72,8,4.4,2,0
+1114,Mar 2025,Unstable,Uninsured,No,54,6,2.3,1,1
+1115,Jan 2026,Unstable,Private,Yes,30,3,3.1,1,1
+1116,Dec 2025,Stable,Medicaid / Medicare,Yes,63,4,2.6,0,1
+1117,May 2025,Experiencing homelessness,Medicaid / Medicare,No,34,6,4.7,1,1
+1118,Oct 2026,Stable,Medicaid / Medicare,Yes,58,7,4.3,3,1
+1119,Aug 2025,Unstable,Medicaid / Medicare,Yes,34,7,3.5,3,0
+1120,Oct 2026,Stable,Medicaid / Medicare,No,41,6,3.7,1,0
+1121,Jan 2025,Stable,Private,No,62,4,3.6,0,1
+1122,Mar 2026,Stable,Medicaid / Medicare,Yes,58,6,3.0,3,1
+1123,Sep 2026,Stable,Uninsured,Yes,42,2,3.1,0,1
+1124,Mar 2026,Unstable,Medicaid / Medicare,Yes,46,8,3.2,3,1
+1125,Apr 2025,Stable,Medicaid / Medicare,Yes,42,6,4.4,4,1
+1126,Jan 2026,Unstable,Medicaid / Medicare,Yes,52,5,2.5,0,0
+1127,Nov 2026,Unstable,Medicaid / Medicare,No,50,7,3.6,0,1
+1128,Mar 2025,Unstable,Private,No,65,3,3.5,3,0
+1129,Jun 2025,Stable,Uninsured,Yes,51,9,4.1,0,1
+1130,May 2026,Stable,Uninsured,Yes,34,5,3.3,1,1
+1131,May 2025,Stable,Medicaid / Medicare,No,37,5,3.8,2,1
+1132,Jan 2026,Unstable,Private,No,39,6,3.7,2,1
+1133,Jun 2026,Stable,Medicaid / Medicare,No,58,3,3.8,1,1
+1134,Nov 2026,Stable,Uninsured,Yes,52,2,2.6,3,1
+1135,Mar 2025,Stable,Private,No,49,4,3.8,2,1
+1136,Jun 2026,Experiencing homelessness,Medicaid / Medicare,No,67,6,4.7,0,1
+1137,Oct 2025,Stable,Private,Yes,57,8,3.9,1,1
+1138,Jan 2025,Stable,Uninsured,Yes,50,3,2.8,1,0
+1139,Dec 2026,Stable,Uninsured,Yes,34,7,2.4,2,1
+1140,Feb 2026,Stable,Private,Yes,39,4,1.7,4,0
+1141,Jul 2025,Stable,Private,Yes,42,0,3.6,2,1
+1142,Apr 2025,Stable,Medicaid / Medicare,No,44,9,2.8,1,1
+1143,Jul 2026,Stable,Uninsured,Yes,54,7,4.1,2,1
+1144,Mar 2025,Stable,Medicaid / Medicare,Yes,41,6,2.9,3,1
+1145,Mar 2026,Stable,Medicaid / Medicare,No,44,4,2.8,0,1
+1146,Jun 2025,Stable,Private,Yes,35,2,2.7,4,1
+1147,Dec 2026,Stable,Medicaid / Medicare,No,38,5,1.7,0,1
+1148,Feb 2025,Unstable,Medicaid / Medicare,No,41,1,2.4,3,0
+1149,Apr 2025,Stable,Private,Yes,55,6,3.6,0,1
+1150,Nov 2025,Stable,Private,No,46,2,4.2,1,1
+1151,Jun 2025,Unstable,Uninsured,Yes,40,3,4.6,0,1
+1152,Dec 2025,Stable,Uninsured,No,30,2,2.7,1,0
+1153,Sep 2026,Unstable,Private,Yes,47,2,3.3,5,1
+1154,Feb 2026,Stable,Uninsured,No,72,4,2.8,5,0
+1155,Dec 2025,Stable,Medicaid / Medicare,No,57,2,4.2,0,1
+1156,Nov 2025,Stable,Medicaid / Medicare,Yes,35,8,4.9,4,1
+1157,Apr 2025,Stable,Medicaid / Medicare,Yes,18,5,3.3,2,1
+1158,May 2025,Unstable,Private,No,42,6,3.5,5,1
+1159,Jan 2025,Stable,Private,No,40,5,3.8,2,1
+1160,Feb 2026,Stable,Uninsured,No,44,11,1.7,0,1
+1161,Nov 2025,Stable,Uninsured,Yes,31,6,3.4,2,0
+1162,May 2025,Stable,Medicaid / Medicare,Yes,19,7,4.1,2,1
+1163,Dec 2025,Stable,Medicaid / Medicare,No,35,4,4.1,0,1
+1164,Jun 2026,Stable,Medicaid / Medicare,No,68,5,1.7,4,1
+1165,Oct 2025,Stable,Private,Yes,32,10,3.3,2,1
+1166,Jun 2025,Stable,Medicaid / Medicare,Yes,18,6,2.3,0,1
+1167,Feb 2026,Stable,Medicaid / Medicare,Yes,63,4,4.3,2,1
+1168,Mar 2026,Experiencing homelessness,Medicaid / Medicare,No,32,6,3.9,0,1
+1169,Sep 2026,Stable,Medicaid / Medicare,Yes,53,8,3.9,3,1
+1170,May 2025,Stable,Medicaid / Medicare,No,55,7,3.7,2,1
+1171,Jun 2026,Stable,Medicaid / Medicare,Yes,61,8,2.9,0,1
+1172,Feb 2025,Stable,Private,No,78,3,3.7,0,1
+1173,Mar 2025,Stable,Medicaid / Medicare,No,37,2,3.9,3,1
+1174,Feb 2025,Stable,Medicaid / Medicare,Yes,30,4,4.1,2,1
+1175,Oct 2025,Stable,Medicaid / Medicare,No,65,3,4.6,3,1
+1176,Oct 2026,Unstable,Medicaid / Medicare,No,56,7,4.7,1,1
+1177,Sep 2025,Unstable,Uninsured,No,40,9,4.6,2,0
+1178,May 2026,Stable,Uninsured,No,43,7,3.6,4,1
+1179,May 2025,Stable,Medicaid / Medicare,Yes,26,4,2.0,2,1
+1180,Nov 2025,Stable,Private,No,41,4,3.7,1,1
+1181,Oct 2026,Unstable,Private,Yes,54,4,4.5,0,1
+1182,Aug 2026,Stable,Uninsured,No,30,8,3.0,0,1
+1183,Jun 2025,Stable,Private,No,29,4,3.0,0,1
+1184,Nov 2026,Unstable,Uninsured,No,40,7,3.4,0,1
+1185,Feb 2025,Unstable,Medicaid / Medicare,Yes,31,3,4.3,0,1
+1186,Feb 2026,Stable,Private,Yes,51,7,2.5,2,1
+1187,Aug 2026,Stable,Medicaid / Medicare,No,39,5,2.9,0,1
+1188,May 2025,Stable,Uninsured,No,62,5,4.9,2,1
+1189,Jul 2025,Stable,Private,No,25,6,3.9,1,1
+1190,Aug 2026,Stable,Private,Yes,31,3,2.4,2,1
+1191,Sep 2026,Unstable,Private,No,57,8,3.2,3,1
+1192,Nov 2026,Experiencing homelessness,Private,No,43,3,6.0,1,0
+1193,Aug 2026,Stable,Private,No,53,3,4.5,3,1
+1194,Jun 2026,Stable,Medicaid / Medicare,Yes,35,2,2.5,2,1
+1195,Nov 2026,Stable,Private,No,56,4,3.4,2,1
+1196,Sep 2026,Stable,Uninsured,No,41,3,3.0,0,1
+1197,Mar 2025,Stable,Uninsured,Yes,48,6,3.8,1,1
+1198,Apr 2026,Unstable,Medicaid / Medicare,No,40,2,2.5,2,1
+1199,Jun 2025,Stable,Uninsured,No,54,8,4.4,4,1
+1200,Jun 2025,Experiencing homelessness,Uninsured,No,45,6,3.3,6,0
+1201,Sep 2025,Stable,Medicaid / Medicare,Yes,40,0,4.0,2,1
+1202,Apr 2025,Unstable,Medicaid / Medicare,Yes,56,5,2.6,2,1
+1203,Apr 2026,Stable,Medicaid / Medicare,No,27,6,5.2,4,0
+1204,Jan 2025,Stable,Medicaid / Medicare,Yes,48,6,1.9,4,1
+1205,Mar 2026,Unstable,Medicaid / Medicare,Yes,35,0,2.1,2,1
+1206,Apr 2025,Stable,Private,No,39,5,2.6,2,1
+1207,Apr 2026,Stable,Medicaid / Medicare,Yes,31,6,4.5,0,0
+1208,Oct 2025,Stable,Private,Yes,56,7,3.1,4,1
+1209,Feb 2025,Stable,Uninsured,No,49,9,1.7,1,1
+1210,Sep 2026,Stable,Uninsured,No,45,4,3.0,1,1
+1211,Oct 2026,Unstable,Medicaid / Medicare,Yes,35,3,3.4,2,1
+1212,Sep 2025,Stable,Medicaid / Medicare,No,18,6,3.9,0,1
+1213,Feb 2026,Experiencing homelessness,Uninsured,Yes,34,1,4.5,1,0
+1214,Dec 2026,Stable,Medicaid / Medicare,Yes,65,9,3.2,2,1
+1215,Feb 2026,Experiencing homelessness,Private,Yes,74,7,2.5,1,1
+1216,Feb 2026,Stable,Medicaid / Medicare,No,61,3,2.4,2,1
+1217,Feb 2026,Experiencing homelessness,Private,Yes,47,9,3.2,2,1
+1218,Jul 2026,Unstable,Private,No,58,9,3.4,1,1
+1219,Nov 2026,Stable,Private,No,43,9,3.3,0,1
+1220,Jul 2026,Stable,Private,No,38,9,3.4,3,1
+1221,Oct 2026,Stable,Medicaid / Medicare,No,68,1,2.8,0,1
+1222,Oct 2026,Stable,Medicaid / Medicare,Yes,49,7,2.9,4,1
+1223,Dec 2025,Experiencing homelessness,Medicaid / Medicare,No,57,8,3.0,3,1
+1224,Jun 2025,Stable,Medicaid / Medicare,Yes,61,4,3.9,3,0
+1225,Oct 2025,Unstable,Private,Yes,55,4,3.6,4,1
+1226,Jan 2025,Stable,Medicaid / Medicare,No,48,3,4.0,0,1
+1227,Jan 2026,Stable,Medicaid / Medicare,Yes,43,1,3.3,0,1
+1228,Sep 2026,Experiencing homelessness,Private,No,69,6,3.9,0,1
+1229,Mar 2025,Unstable,Private,No,64,1,3.1,3,0
+1230,Nov 2026,Unstable,Private,No,37,3,4.3,3,0
+1231,Nov 2025,Unstable,Private,Yes,52,1,3.3,2,1
+1232,Mar 2025,Experiencing homelessness,Medicaid / Medicare,Yes,54,3,2.4,1,1
+1233,Sep 2025,Stable,Private,No,24,5,3.2,1,1
+1234,Apr 2025,Unstable,Private,No,59,3,4.1,3,1
+1235,Nov 2025,Unstable,Medicaid / Medicare,Yes,42,5,4.1,0,0
+1236,Apr 2025,Stable,Private,No,42,5,4.3,3,1
+1237,Feb 2026,Stable,Private,Yes,57,7,3.0,3,1
+1238,Dec 2025,Unstable,Medicaid / Medicare,Yes,39,2,3.9,1,0
+1239,Apr 2025,Unstable,Uninsured,Yes,42,1,4.3,2,1
+1240,May 2025,Stable,Uninsured,No,50,7,3.7,2,0
+1241,Aug 2025,Stable,Private,No,51,6,3.2,1,1
+1242,Jun 2026,Stable,Medicaid / Medicare,No,73,5,3.5,0,1
+1243,May 2025,Unstable,Private,Yes,27,3,3.5,3,0
+1244,May 2026,Unstable,Uninsured,Yes,39,0,4.1,2,0
+1245,Oct 2026,Stable,Uninsured,No,53,8,5.0,1,1
+1246,Jan 2026,Experiencing homelessness,Medicaid / Medicare,No,47,3,2.9,1,1
+1247,Jul 2026,Stable,Medicaid / Medicare,No,45,8,3.7,0,1
+1248,Jun 2026,Stable,Private,No,60,13,3.1,0,1
+1249,Mar 2026,Unstable,Private,No,48,1,2.6,0,1
+1250,Jul 2026,Stable,Medicaid / Medicare,Yes,48,9,4.0,0,1
+1251,Aug 2025,Experiencing homelessness,Private,Yes,42,8,2.7,1,0
+1252,Jan 2026,Stable,Medicaid / Medicare,Yes,53,3,2.5,4,1
+1253,Oct 2026,Stable,Uninsured,No,52,7,1.9,3,1
+1254,Oct 2026,Stable,Uninsured,No,65,5,3.7,2,1
+1255,Nov 2025,Stable,Private,No,40,0,3.3,0,1
+1256,Mar 2025,Stable,Private,No,33,0,4.1,0,0
+1257,Jun 2026,Stable,Uninsured,No,21,7,4.2,2,1
+1258,Aug 2026,Stable,Uninsured,Yes,50,8,4.4,3,1
+1259,May 2025,Stable,Medicaid / Medicare,No,55,6,2.3,0,1
+1260,Nov 2026,Stable,Medicaid / Medicare,Yes,50,6,3.1,0,1
+1261,Jan 2025,Unstable,Medicaid / Medicare,No,28,5,3.7,1,1
+1262,Mar 2026,Unstable,Medicaid / Medicare,Yes,63,3,4.9,0,1
+1263,Aug 2025,Stable,Medicaid / Medicare,Yes,76,4,2.4,1,1
+1264,Jun 2026,Stable,Private,Yes,68,1,3.8,0,1
+1265,Feb 2025,Unstable,Private,Yes,50,6,2.8,1,1
+1266,Feb 2026,Stable,Private,Yes,78,7,4.3,2,1
+1267,May 2025,Stable,Medicaid / Medicare,No,62,7,2.9,3,0
+1268,Dec 2026,Stable,Medicaid / Medicare,Yes,18,5,3.7,0,1
+1269,Sep 2026,Unstable,Medicaid / Medicare,Yes,39,2,1.9,0,1
+1270,May 2026,Stable,Medicaid / Medicare,Yes,39,6,2.9,1,1
+1271,Sep 2025,Stable,Private,Yes,53,6,4.0,0,1
+1272,Aug 2026,Experiencing homelessness,Medicaid / Medicare,Yes,56,4,3.8,2,1
+1273,Feb 2025,Unstable,Medicaid / Medicare,No,39,0,3.5,2,1
+1274,Mar 2026,Unstable,Medicaid / Medicare,No,43,6,3.5,0,1
+1275,Feb 2025,Stable,Medicaid / Medicare,No,46,3,4.0,3,1
+1276,Nov 2026,Experiencing homelessness,Uninsured,Yes,62,5,3.6,1,1
+1277,Nov 2026,Stable,Private,No,36,2,4.7,0,1
+1278,Aug 2025,Stable,Medicaid / Medicare,No,38,8,1.7,2,1
+1279,Nov 2025,Stable,Private,Yes,39,7,2.3,0,1
+1280,Aug 2025,Stable,Medicaid / Medicare,No,39,3,4.6,4,0
+1281,Sep 2026,Stable,Uninsured,Yes,42,8,2.6,3,1
+1282,Sep 2025,Unstable,Medicaid / Medicare,Yes,54,5,2.7,3,1
+1283,Dec 2026,Unstable,Medicaid / Medicare,Yes,18,8,4.0,2,1
+1284,Sep 2025,Experiencing homelessness,Uninsured,Yes,37,7,2.5,2,1
+1285,Apr 2025,Stable,Uninsured,No,29,2,4.1,1,0
+1286,Jan 2025,Stable,Uninsured,Yes,58,8,3.7,4,1
+1287,Jun 2026,Stable,Uninsured,No,43,6,3.1,1,1
+1288,Jul 2026,Unstable,Medicaid / Medicare,Yes,27,3,2.6,2,1
+1289,Dec 2026,Unstable,Medicaid / Medicare,Yes,57,2,2.9,4,1
+1290,May 2026,Stable,Uninsured,Yes,23,7,3.5,0,1
+1291,Sep 2025,Stable,Medicaid / Medicare,No,77,3,4.4,1,1
+1292,Sep 2026,Stable,Medicaid / Medicare,Yes,40,6,4.1,2,1
+1293,Jul 2025,Stable,Private,Yes,45,6,2.6,3,1
+1294,Mar 2025,Stable,Medicaid / Medicare,No,46,10,4.1,1,1
+1295,Sep 2026,Stable,Private,No,37,7,1.9,2,1
+1296,Nov 2025,Stable,Private,Yes,64,3,6.0,5,0
+1297,Oct 2026,Experiencing homelessness,Uninsured,No,49,8,2.1,1,1
+1298,Jul 2026,Stable,Private,Yes,33,2,3.0,1,1
+1299,Aug 2025,Stable,Private,No,41,8,4.9,2,1
+1300,May 2026,Stable,Private,No,63,2,3.7,5,1
+1301,Jul 2025,Stable,Medicaid / Medicare,Yes,35,5,2.5,0,1
+1302,Oct 2026,Experiencing homelessness,Medicaid / Medicare,No,45,6,4.6,0,1
+1303,Dec 2026,Experiencing homelessness,Medicaid / Medicare,Yes,55,3,3.2,4,1
+1304,Feb 2026,Experiencing homelessness,Private,No,65,11,3.5,0,1
+1305,Jun 2026,Stable,Private,No,45,5,1.7,0,1
+1306,Dec 2026,Stable,Private,No,42,8,2.7,3,0
+1307,Nov 2026,Unstable,Uninsured,Yes,27,6,4.0,1,1
+1308,Aug 2026,Experiencing homelessness,Private,No,44,7,2.3,2,1
+1309,Sep 2025,Stable,Medicaid / Medicare,No,28,6,3.6,1,1
+1310,Aug 2025,Stable,Medicaid / Medicare,Yes,51,7,2.9,0,1
+1311,Nov 2026,Stable,Private,No,30,4,3.5,0,1
+1312,Nov 2026,Stable,Private,No,41,7,2.8,0,1
+1313,Dec 2025,Experiencing homelessness,Uninsured,No,56,4,3.6,0,1
+1314,Nov 2026,Stable,Uninsured,No,48,7,3.1,3,1
+1315,Sep 2026,Stable,Medicaid / Medicare,Yes,18,4,2.4,2,1
+1316,Nov 2025,Stable,Medicaid / Medicare,No,53,6,4.5,2,1
+1317,Mar 2025,Stable,Medicaid / Medicare,No,50,6,2.5,0,1
+1318,Mar 2025,Stable,Medicaid / Medicare,No,38,1,4.0,5,1
+1319,Mar 2026,Stable,Medicaid / Medicare,No,23,4,3.0,0,1
+1320,Feb 2026,Stable,Medicaid / Medicare,No,47,6,2.9,0,1
+1321,Jun 2026,Unstable,Medicaid / Medicare,Yes,40,7,2.6,3,1
+1322,Nov 2026,Experiencing homelessness,Uninsured,No,27,1,2.4,1,0
+1323,Nov 2025,Stable,Private,No,45,7,4.4,0,0
+1324,Jun 2026,Stable,Medicaid / Medicare,Yes,30,3,4.7,0,1
+1325,May 2026,Stable,Private,No,72,5,3.8,0,1
+1326,Dec 2026,Unstable,Private,No,46,4,3.3,0,1
+1327,Sep 2026,Unstable,Medicaid / Medicare,No,42,8,3.1,1,1
+1328,Aug 2026,Stable,Private,No,39,3,3.8,2,1
+1329,Sep 2026,Stable,Private,Yes,34,3,4.4,3,1
+1330,Aug 2025,Stable,Medicaid / Medicare,No,56,8,3.2,3,1
+1331,Aug 2026,Stable,Medicaid / Medicare,Yes,70,4,3.1,4,1
+1332,Feb 2026,Stable,Private,Yes,44,5,2.9,2,1
+1333,Jun 2025,Unstable,Uninsured,Yes,48,0,3.6,0,1
+1334,Nov 2025,Stable,Medicaid / Medicare,No,58,1,4.1,3,0
+1335,Oct 2025,Stable,Uninsured,Yes,44,7,2.4,3,1
+1336,Jul 2025,Stable,Medicaid / Medicare,No,49,7,3.2,0,1
+1337,Mar 2025,Stable,Medicaid / Medicare,Yes,61,3,3.5,2,1
+1338,Jul 2025,Experiencing homelessness,Medicaid / Medicare,No,63,2,3.5,1,1
+1339,Jul 2026,Unstable,Private,No,37,4,2.9,1,1
+1340,Feb 2025,Experiencing homelessness,Private,Yes,49,10,2.4,2,1
+1341,Jan 2025,Stable,Private,Yes,43,9,4.2,0,1
+1342,Jul 2026,Experiencing homelessness,Medicaid / Medicare,No,53,8,3.7,4,1
+1343,Aug 2025,Stable,Medicaid / Medicare,No,42,6,3.4,2,1
+1344,Feb 2026,Stable,Private,Yes,47,6,4.3,0,1
+1345,Jan 2026,Stable,Private,No,61,3,2.2,1,1
+1346,Jul 2025,Stable,Uninsured,Yes,25,3,1.7,1,1
+1347,Nov 2026,Stable,Medicaid / Medicare,Yes,42,6,3.3,1,1
+1348,Sep 2026,Stable,Uninsured,Yes,32,6,3.1,2,1
+1349,Sep 2026,Stable,Uninsured,Yes,41,8,4.3,5,1
+1350,May 2025,Stable,Medicaid / Medicare,No,54,3,4.5,2,0
+1351,Jun 2025,Stable,Medicaid / Medicare,Yes,46,6,2.6,2,1
+1352,Jan 2026,Unstable,Medicaid / Medicare,Yes,34,8,3.0,2,1
+1353,Apr 2025,Stable,Medicaid / Medicare,No,68,7,3.7,3,1
+1354,Apr 2026,Stable,Medicaid / Medicare,Yes,36,5,3.1,0,0
+1355,Dec 2026,Stable,Private,No,18,3,4.0,0,1
+1356,May 2025,Stable,Medicaid / Medicare,Yes,60,6,5.2,0,1
+1357,May 2026,Experiencing homelessness,Medicaid / Medicare,No,54,1,2.0,0,1
+1358,Aug 2026,Stable,Private,No,32,1,4.7,2,0
+1359,Jan 2025,Unstable,Uninsured,Yes,52,3,3.1,1,0
+1360,Dec 2026,Stable,Uninsured,No,68,5,3.0,0,1
+1361,Aug 2025,Stable,Medicaid / Medicare,No,61,4,3.8,3,1
+1362,Jul 2026,Unstable,Uninsured,No,37,3,3.5,1,1
+1363,Feb 2026,Experiencing homelessness,Uninsured,No,54,5,3.1,2,1
+1364,Dec 2025,Stable,Uninsured,Yes,53,4,4.2,2,1
+1365,Jun 2025,Unstable,Medicaid / Medicare,No,38,3,4.2,2,0
+1366,Aug 2026,Stable,Private,Yes,63,10,3.6,3,1
+1367,Jan 2025,Stable,Private,No,39,9,3.7,0,1
+1368,Dec 2026,Stable,Medicaid / Medicare,No,24,11,4.3,1,1
+1369,Feb 2025,Unstable,Medicaid / Medicare,Yes,37,7,5.5,2,0
+1370,Aug 2026,Stable,Uninsured,No,31,6,2.4,5,1
+1371,Oct 2025,Unstable,Uninsured,No,25,5,2.1,2,1
+1372,Apr 2025,Unstable,Uninsured,Yes,49,4,3.6,3,0
+1373,Jun 2025,Stable,Uninsured,Yes,24,5,3.0,4,1
+1374,Dec 2026,Unstable,Medicaid / Medicare,No,48,6,3.3,3,0
+1375,Oct 2025,Unstable,Medicaid / Medicare,No,42,4,4.1,0,1
+1376,Oct 2026,Stable,Uninsured,No,54,3,3.3,3,0
+1377,Jun 2026,Unstable,Private,No,59,3,5.4,1,1
+1378,Jan 2026,Stable,Private,No,47,2,5.2,0,1
+1379,Nov 2025,Stable,Private,Yes,77,6,2.8,0,1
+1380,Feb 2026,Unstable,Medicaid / Medicare,Yes,63,2,3.8,2,1
+1381,Jul 2026,Unstable,Uninsured,Yes,43,8,3.9,1,1
+1382,Nov 2026,Unstable,Private,Yes,30,4,2.5,0,1
+1383,Aug 2026,Unstable,Medicaid / Medicare,No,78,6,3.9,0,1
+1384,Feb 2025,Unstable,Uninsured,No,60,5,3.3,2,1
+1385,Aug 2025,Stable,Medicaid / Medicare,Yes,58,0,2.8,2,0
+1386,Mar 2026,Unstable,Medicaid / Medicare,Yes,57,0,2.9,0,1
+1387,Dec 2026,Experiencing homelessness,Medicaid / Medicare,Yes,35,4,3.5,1,0
+1388,Jun 2025,Stable,Medicaid / Medicare,Yes,28,2,1.8,3,1
+1389,May 2025,Stable,Uninsured,No,44,0,4.4,1,0
+1390,Feb 2026,Experiencing homelessness,Medicaid / Medicare,Yes,49,3,5.2,6,0
+1391,Mar 2025,Unstable,Medicaid / Medicare,Yes,28,5,4.1,0,1
+1392,Oct 2025,Stable,Private,No,48,5,2.6,1,1
+1393,Jun 2026,Unstable,Uninsured,Yes,64,1,4.1,2,1
+1394,Apr 2026,Experiencing homelessness,Private,Yes,64,4,5.0,3,1
+1395,Mar 2025,Stable,Medicaid / Medicare,Yes,51,8,3.1,2,1
+1396,Jun 2026,Stable,Uninsured,Yes,38,3,3.2,2,1
+1397,May 2026,Unstable,Medicaid / Medicare,No,43,5,2.9,2,1
+1398,Feb 2025,Stable,Medicaid / Medicare,No,58,3,3.2,2,1
+1399,Jan 2026,Stable,Medicaid / Medicare,Yes,41,3,3.4,2,1
+1400,Mar 2025,Experiencing homelessness,Medicaid / Medicare,No,26,4,4.0,3,1
+1401,Sep 2025,Stable,Medicaid / Medicare,No,30,6,2.7,0,1
+1402,Jan 2026,Experiencing homelessness,Private,No,39,7,2.5,0,1
+1403,Jun 2025,Stable,Uninsured,No,35,6,3.4,2,1
+1404,Jun 2026,Stable,Medicaid / Medicare,No,35,8,3.0,0,1
+1405,Jul 2026,Stable,Uninsured,No,43,7,2.4,0,1
+1406,Apr 2026,Stable,Medicaid / Medicare,No,56,7,4.4,2,1
+1407,Mar 2026,Unstable,Private,Yes,68,4,4.5,3,1
+1408,Jan 2025,Stable,Medicaid / Medicare,No,39,5,2.7,1,1
+1409,Apr 2025,Stable,Medicaid / Medicare,No,50,6,3.2,0,0
+1410,Jul 2026,Stable,Medicaid / Medicare,Yes,37,7,4.0,0,1
+1411,Apr 2025,Experiencing homelessness,Private,No,57,10,2.4,3,1
+1412,Jun 2026,Stable,Uninsured,No,62,2,4.7,2,1
+1413,Aug 2026,Stable,Uninsured,No,54,8,3.1,0,1
+1414,Sep 2025,Unstable,Uninsured,No,46,3,4.6,0,1
+1415,Aug 2026,Experiencing homelessness,Medicaid / Medicare,No,58,4,4.1,2,0
+1416,Nov 2025,Experiencing homelessness,Medicaid / Medicare,No,27,11,3.9,0,1
+1417,Aug 2026,Stable,Uninsured,No,36,0,4.1,1,0
+1418,May 2026,Stable,Medicaid / Medicare,No,46,6,2.7,0,1
+1419,Apr 2026,Experiencing homelessness,Medicaid / Medicare,No,51,5,4.0,1,0
+1420,Sep 2025,Stable,Medicaid / Medicare,No,27,7,4.0,4,1
+1421,Jul 2025,Experiencing homelessness,Private,No,59,5,3.3,0,1
+1422,Dec 2025,Stable,Uninsured,No,28,4,2.3,0,1
+1423,Jul 2025,Stable,Medicaid / Medicare,No,72,8,3.4,0,1
+1424,Jan 2025,Stable,Uninsured,No,46,7,4.3,2,1
+1425,Mar 2026,Unstable,Uninsured,Yes,50,5,3.8,3,1
+1426,Aug 2026,Unstable,Private,No,56,3,3.1,3,1
+1427,Jun 2026,Unstable,Uninsured,Yes,49,5,5.9,2,0
+1428,Mar 2026,Stable,Private,No,61,5,3.8,0,1
+1429,Nov 2025,Stable,Uninsured,No,41,7,2.6,3,1
+1430,Sep 2025,Experiencing homelessness,Private,No,66,2,2.8,3,0
+1431,Jun 2025,Experiencing homelessness,Medicaid / Medicare,No,44,6,2.2,2,1
+1432,Jan 2026,Stable,Private,Yes,55,2,1.7,2,1
+1433,Aug 2026,Stable,Uninsured,Yes,34,6,4.7,1,1
+1434,Nov 2026,Stable,Medicaid / Medicare,No,45,3,3.9,3,1
+1435,Jan 2026,Stable,Medicaid / Medicare,No,28,3,3.6,1,1
+1436,Jul 2026,Stable,Private,No,47,6,4.4,2,1
+1437,Nov 2026,Experiencing homelessness,Medicaid / Medicare,Yes,71,5,4.5,2,1
+1438,Mar 2025,Stable,Private,No,38,4,3.4,0,1
+1439,May 2026,Stable,Uninsured,No,39,4,3.3,2,1
+1440,Jun 2026,Stable,Medicaid / Medicare,Yes,51,5,3.1,1,1
+1441,Jun 2025,Unstable,Medicaid / Medicare,No,38,4,3.1,3,1
+1442,Jul 2025,Stable,Medicaid / Medicare,No,58,1,5.6,1,1
+1443,Jul 2025,Stable,Private,No,42,7,4.4,2,1
+1444,Feb 2026,Unstable,Medicaid / Medicare,Yes,37,5,4.0,5,0
+1445,Jan 2025,Stable,Medicaid / Medicare,Yes,22,4,1.7,3,1
+1446,Apr 2025,Stable,Medicaid / Medicare,Yes,39,9,3.1,4,1
+1447,May 2026,Stable,Medicaid / Medicare,Yes,35,2,3.3,1,0
+1448,Dec 2026,Unstable,Medicaid / Medicare,Yes,43,8,1.8,0,1
+1449,Sep 2026,Stable,Private,Yes,51,4,4.6,1,1
+1450,Jan 2025,Unstable,Medicaid / Medicare,No,52,6,4.0,3,1
+1451,May 2026,Unstable,Uninsured,No,60,9,2.9,1,1
+1452,Nov 2026,Stable,Private,Yes,55,7,3.5,0,1
+1453,Jan 2025,Unstable,Medicaid / Medicare,Yes,74,3,3.2,2,1
+1454,Feb 2026,Stable,Medicaid / Medicare,Yes,43,6,2.4,1,1
+1455,Mar 2025,Unstable,Uninsured,No,56,11,3.5,1,1
+1456,Dec 2025,Stable,Medicaid / Medicare,No,47,5,3.9,1,1
+1457,May 2025,Unstable,Private,No,51,1,3.0,2,1
+1458,Jun 2026,Stable,Medicaid / Medicare,Yes,49,5,3.1,1,0
+1459,Dec 2026,Experiencing homelessness,Medicaid / Medicare,No,34,5,3.5,2,1
+1460,May 2026,Experiencing homelessness,Private,No,32,1,2.6,2,0
+1461,Aug 2026,Stable,Uninsured,Yes,59,7,4.3,1,1
+1462,Dec 2026,Stable,Private,No,42,3,3.3,1,1
+1463,Nov 2025,Stable,Uninsured,Yes,59,5,1.9,2,1
+1464,Dec 2025,Stable,Private,No,45,6,5.2,1,1
+1465,Jan 2026,Unstable,Medicaid / Medicare,Yes,53,3,3.1,2,0
+1466,Nov 2026,Stable,Private,Yes,47,9,3.4,2,0
+1467,Oct 2026,Stable,Private,No,27,2,3.5,1,1
+1468,Feb 2026,Stable,Medicaid / Medicare,No,54,7,3.9,0,1
+1469,Jan 2026,Experiencing homelessness,Uninsured,No,38,5,3.7,1,1
+1470,Jan 2025,Stable,Private,No,45,2,4.0,3,1
+1471,Jan 2025,Stable,Medicaid / Medicare,Yes,64,6,4.2,5,1
+1472,Jan 2026,Stable,Medicaid / Medicare,No,46,4,4.0,3,1
+1473,Sep 2026,Stable,Private,Yes,34,8,3.3,3,1
+1474,Sep 2026,Experiencing homelessness,Private,Yes,60,7,3.4,1,1
+1475,Dec 2025,Stable,Private,No,28,7,4.4,1,1
+1476,Oct 2026,Unstable,Medicaid / Medicare,No,69,6,4.2,1,1
+1477,Feb 2026,Unstable,Private,Yes,78,3,2.6,1,1
+1478,Jul 2026,Stable,Medicaid / Medicare,Yes,27,2,3.0,0,1
+1479,Dec 2025,Stable,Medicaid / Medicare,Yes,37,8,2.0,2,1
+1480,Aug 2025,Experiencing homelessness,Medicaid / Medicare,Yes,54,9,2.6,4,1
+1481,Feb 2026,Stable,Private,Yes,39,3,3.9,1,1
+1482,Oct 2026,Experiencing homelessness,Uninsured,No,54,6,2.9,1,1
+1483,Aug 2026,Stable,Uninsured,Yes,52,4,2.9,4,1
+1484,Mar 2026,Stable,Medicaid / Medicare,Yes,66,7,2.4,1,1
+1485,Aug 2025,Unstable,Private,Yes,36,6,2.8,3,0
+1486,Apr 2025,Experiencing homelessness,Medicaid / Medicare,No,55,4,2.1,0,1
+1487,Sep 2025,Stable,Uninsured,No,56,4,4.3,0,1
+1488,Mar 2025,Stable,Medicaid / Medicare,No,45,3,1.7,3,1
+1489,Sep 2025,Stable,Private,No,54,5,3.5,1,1
+1490,Aug 2025,Stable,Medicaid / Medicare,Yes,45,1,2.2,0,1
+1491,Apr 2026,Experiencing homelessness,Medicaid / Medicare,No,41,5,4.5,1,0
+1492,Nov 2026,Stable,Medicaid / Medicare,No,39,5,2.7,1,1
+1493,Jul 2025,Unstable,Medicaid / Medicare,No,40,2,3.6,4,0
+1494,Jan 2025,Experiencing homelessness,Medicaid / Medicare,No,46,4,1.7,2,1
+1495,May 2025,Experiencing homelessness,Medicaid / Medicare,No,53,0,3.3,2,0
+1496,Jul 2026,Experiencing homelessness,Private,Yes,34,1,3.8,2,1
+1497,Feb 2026,Stable,Medicaid / Medicare,No,41,7,3.8,1,1
+1498,Nov 2026,Stable,Medicaid / Medicare,No,42,3,2.4,2,1
+1499,May 2026,Stable,Private,Yes,42,9,3.8,0,1
+1500,Oct 2026,Stable,Uninsured,No,51,6,3.7,1,1
+1501,Oct 2025,Stable,Medicaid / Medicare,Yes,42,4,2.8,1,1
+1502,Mar 2026,Stable,Medicaid / Medicare,Yes,51,3,3.8,1,1
+1503,Sep 2025,Experiencing homelessness,Private,No,26,5,3.3,0,0
+1504,Jan 2026,Stable,Medicaid / Medicare,Yes,52,5,1.7,1,1
+1505,Mar 2025,Unstable,Medicaid / Medicare,No,67,3,3.5,2,1
+1506,Mar 2025,Unstable,Private,No,48,8,3.7,1,1
+1507,Jun 2025,Unstable,Medicaid / Medicare,Yes,38,6,4.4,0,1
+1508,Jun 2025,Stable,Private,No,54,5,3.3,2,1
+1509,Jan 2025,Experiencing homelessness,Medicaid / Medicare,No,52,2,3.5,3,0
+1510,Mar 2025,Stable,Private,Yes,56,5,2.3,2,1
+1511,Jul 2025,Stable,Uninsured,Yes,51,0,5.7,3,1
+1512,Apr 2026,Stable,Private,No,53,9,1.7,1,1
+1513,Jan 2026,Stable,Private,Yes,41,6,3.6,3,1
+1514,Sep 2026,Stable,Private,No,34,0,3.1,1,1
+1515,Oct 2026,Stable,Uninsured,Yes,55,7,3.4,1,1
+1516,Jan 2026,Unstable,Uninsured,No,67,6,1.7,1,1
+1517,Jul 2026,Unstable,Uninsured,Yes,30,0,3.4,2,1
+1518,Jan 2026,Stable,Uninsured,Yes,37,3,1.7,0,1
+1519,Sep 2025,Stable,Private,No,35,4,3.9,1,1
+1520,Nov 2025,Stable,Private,No,47,3,3.0,2,1
+1521,Oct 2026,Unstable,Medicaid / Medicare,Yes,47,5,3.9,1,1
+1522,May 2026,Stable,Medicaid / Medicare,No,37,5,3.4,0,1
+1523,Feb 2025,Stable,Private,No,74,3,2.1,1,1
+1524,Feb 2026,Stable,Private,Yes,46,3,3.5,0,0
+1525,Sep 2026,Unstable,Uninsured,Yes,78,0,4.3,1,0
+1526,Sep 2025,Stable,Medicaid / Medicare,Yes,56,5,2.3,3,0
+1527,Oct 2026,Stable,Medicaid / Medicare,No,43,4,4.6,1,0
+1528,Sep 2025,Unstable,Medicaid / Medicare,Yes,34,5,3.4,1,0
+1529,Feb 2026,Experiencing homelessness,Private,No,48,7,2.9,1,1
+1530,Mar 2025,Stable,Uninsured,No,39,4,2.7,4,1
+1531,Jun 2026,Stable,Uninsured,No,74,7,2.1,0,1
+1532,Nov 2026,Stable,Medicaid / Medicare,Yes,69,6,3.6,0,1
+1533,Aug 2026,Experiencing homelessness,Private,Yes,42,4,3.7,1,1
+1534,Jul 2025,Stable,Private,Yes,37,3,5.0,3,1
+1535,Dec 2025,Stable,Medicaid / Medicare,No,44,6,5.3,2,0
+1536,Apr 2025,Stable,Medicaid / Medicare,No,39,4,3.9,6,0
+1537,Jun 2025,Stable,Uninsured,Yes,46,3,3.1,0,1
+1538,Apr 2026,Stable,Medicaid / Medicare,Yes,33,5,3.3,4,1
+1539,Mar 2025,Stable,Private,No,66,5,3.2,2,1
+1540,Feb 2025,Stable,Uninsured,Yes,19,4,3.1,3,1
+1541,Jul 2025,Unstable,Medicaid / Medicare,No,46,6,6.0,1,1
+1542,Oct 2025,Stable,Private,No,35,7,2.7,0,1
+1543,Oct 2025,Experiencing homelessness,Medicaid / Medicare,No,47,7,5.0,3,0
+1544,Mar 2026,Stable,Medicaid / Medicare,No,20,5,3.5,3,1
+1545,Jan 2025,Experiencing homelessness,Medicaid / Medicare,Yes,58,8,3.1,2,1
+1546,Jul 2025,Experiencing homelessness,Medicaid / Medicare,Yes,41,4,3.7,5,0
+1547,Aug 2025,Stable,Private,No,57,9,4.2,3,1
+1548,Jan 2025,Stable,Medicaid / Medicare,No,68,4,4.3,3,1
+1549,Jan 2026,Stable,Medicaid / Medicare,No,29,6,3.2,0,0
+1550,Jul 2026,Stable,Uninsured,No,23,3,4.1,2,0
+1551,Jun 2025,Stable,Private,Yes,38,3,2.8,1,1
+1552,Aug 2026,Stable,Private,Yes,55,3,3.6,3,1
+1553,May 2025,Stable,Medicaid / Medicare,No,29,5,3.5,3,0
+1554,May 2026,Stable,Medicaid / Medicare,No,39,5,3.5,0,1
+1555,Feb 2026,Unstable,Private,Yes,60,6,2.5,2,1
+1556,Jan 2026,Experiencing homelessness,Uninsured,No,18,2,3.1,4,1
+1557,Sep 2026,Stable,Uninsured,Yes,35,4,1.9,3,1
+1558,Jul 2025,Unstable,Medicaid / Medicare,No,23,6,4.6,4,1
+1559,Dec 2025,Unstable,Uninsured,Yes,25,6,4.1,2,1
+1560,Jun 2025,Stable,Uninsured,Yes,65,3,3.1,0,0
+1561,Aug 2026,Experiencing homelessness,Medicaid / Medicare,Yes,48,6,4.3,2,1
+1562,Jun 2025,Stable,Medicaid / Medicare,No,77,5,3.6,1,1
+1563,Dec 2025,Unstable,Private,No,46,4,6.0,1,1
+1564,Oct 2026,Stable,Medicaid / Medicare,No,65,9,3.1,0,1
+1565,Jul 2025,Experiencing homelessness,Private,Yes,22,1,4.4,3,0
+1566,Jan 2026,Stable,Medicaid / Medicare,No,47,6,4.2,4,1
+1567,Oct 2026,Stable,Medicaid / Medicare,No,70,6,2.2,1,1
+1568,Apr 2026,Stable,Private,Yes,30,6,4.1,3,1
+1569,Jun 2025,Unstable,Medicaid / Medicare,Yes,57,7,5.1,2,0
+1570,Dec 2026,Stable,Medicaid / Medicare,No,35,7,2.7,1,1
+1571,Sep 2025,Stable,Medicaid / Medicare,No,38,4,4.0,0,1
+1572,May 2025,Stable,Private,Yes,49,4,4.5,1,1
+1573,Feb 2026,Stable,Uninsured,Yes,51,3,3.5,0,1
+1574,Jun 2026,Stable,Medicaid / Medicare,No,21,5,3.2,2,1
+1575,Nov 2026,Stable,Uninsured,No,53,9,2.7,3,1
+1576,Jan 2025,Stable,Uninsured,Yes,45,4,3.2,1,1
+1577,Nov 2026,Stable,Medicaid / Medicare,No,46,3,4.2,2,1
+1578,Jul 2026,Unstable,Private,No,44,6,3.0,1,1
+1579,May 2025,Unstable,Private,No,41,0,4.7,1,1
+1580,Feb 2025,Stable,Medicaid / Medicare,Yes,35,4,2.9,1,1
+1581,May 2026,Unstable,Medicaid / Medicare,Yes,55,4,3.5,0,1
+1582,Apr 2026,Unstable,Medicaid / Medicare,Yes,38,4,4.5,0,1
+1583,Jun 2026,Stable,Uninsured,Yes,43,8,3.7,2,1
+1584,Jun 2025,Unstable,Medicaid / Medicare,No,67,7,3.8,0,1
+1585,Jan 2026,Stable,Uninsured,Yes,46,6,3.1,3,1
+1586,Nov 2026,Unstable,Uninsured,Yes,53,7,4.0,0,1
+1587,Aug 2026,Stable,Uninsured,No,55,4,3.4,1,1
+1588,Apr 2025,Stable,Medicaid / Medicare,No,60,3,4.1,2,0
+1589,Jun 2026,Experiencing homelessness,Medicaid / Medicare,No,41,7,3.5,1,1
+1590,Jul 2025,Stable,Private,No,19,5,2.5,0,1
+1591,Sep 2026,Unstable,Private,No,51,5,3.8,0,1
+1592,Jun 2025,Stable,Uninsured,Yes,37,8,4.3,0,0
+1593,Sep 2025,Stable,Private,No,62,5,3.6,3,1
+1594,Apr 2026,Experiencing homelessness,Private,No,29,8,3.2,2,1
+1595,Dec 2025,Experiencing homelessness,Medicaid / Medicare,No,44,6,3.8,1,1
+1596,Feb 2025,Stable,Private,No,55,5,4.1,0,1
+1597,Oct 2026,Unstable,Medicaid / Medicare,No,41,3,2.0,2,1
+1598,Sep 2026,Unstable,Medicaid / Medicare,No,30,4,4.6,4,1
+1599,May 2026,Experiencing homelessness,Medicaid / Medicare,Yes,26,6,3.9,4,1
+1600,May 2026,Experiencing homelessness,Medicaid / Medicare,No,55,0,3.1,0,1

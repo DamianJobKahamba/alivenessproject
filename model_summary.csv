@@ -1,0 +1,10 @@
+term,odds_ratio,ci_low,ci_high,p_value
+Housing: Unstable vs Stable,0.648,0.467,0.9,0.0097
+Housing: Experiencing homelessness vs Stable,0.388,0.261,0.578,0.0
+Insurance: Private vs Medicaid / Medicare,1.602,1.122,2.29,0.0096
+Insurance: Uninsured vs Medicaid / Medicare,0.688,0.488,0.972,0.034
+Food support used: Yes vs No,0.867,0.651,1.155,0.3293
+Age (per +1 SD = 12.8 years),1.192,1.035,1.372,0.0149
+Care visits in 12 months (per +1 SD = 2.5 visits),1.834,1.575,2.136,0.0
+Baseline viral load (log10) (per +1 SD = 0.9 log10),0.551,0.476,0.639,0.0
+"Missed appointments, prior year (per +1 SD = 1.3 appts)",0.708,0.618,0.812,0.0
